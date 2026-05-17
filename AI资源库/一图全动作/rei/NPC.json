@@ -1,0 +1,184 @@
+{
+    "schemaVersion": 1,
+    "meta": {
+        "id": "npc_mechanic_025",
+        "displayName": "Rei",
+        "style": "wasteland_scifi",
+        "category": "function",
+        "types": [
+            "function",
+            "combatant",
+            "merchant"
+        ],
+        "description": "“齿轮墓场的电火花”，对机械有着近乎直觉理解力的天才机械师，能用巨型扳手敲碎最硬的装甲。",
+        "generator": "manual_template_v1",
+        "createdAt": "2026-04-18T10:00:00Z",
+        "updatedAt": "2026-04-18T10:00:00Z",
+        "tags": [
+            "机械师",
+            "近战输出",
+            "粉色双马尾",
+            "电荷武器"
+        ]
+    },
+    "assets": {
+        "spritePath": "./sprite.png",
+        "thumbPath": "./thumb.png"
+    },
+    "spritesheet": {
+        "layoutVersion": "yituquan_v1",
+        "frameWidth": 21,
+        "frameHeight": 42,
+        "columns": 8,
+        "rows": 12,
+        "margin": 0,
+        "spacing": 0,
+        "defaultFps": 10,
+        "animations": {
+            "idle_down": {
+                "row": 0,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            },
+            "walk_down": {
+                "row": 1,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            },
+            "idle_left": {
+                "row": 2,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            },
+            "walk_left": {
+                "row": 3,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            },
+            "attack_down": {
+                "row": 4,
+                "from": 0,
+                "to": 5,
+                "loop": false
+            },
+            "skill_shock": {
+                "row": 5,
+                "from": 0,
+                "to": 7,
+                "loop": false
+            },
+            "idle_up": {
+                "row": 6,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            },
+            "walk_up": {
+                "row": 7,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            }
+        }
+    },
+    "gameplay": {
+        "faction": "齿轮墓场",
+        "role": "heavy_melee_mechanic",
+        "level": 24,
+        "stats": {
+            "hp": 2800,
+            "attack": 170,
+            "defense": 110,
+            "agility": 65,
+            "moveSpeed": 3.2
+        },
+        "interaction": {
+            "canTalk": true,
+            "canTrade": true,
+            "questGiver": true
+        },
+        "merchant": {
+            "enabled": true,
+            "shopItems": [
+                {
+                    "itemId": "part_electric_core",
+                    "itemName": "高压电荷核心",
+                    "itemType": "武器模组",
+                    "price": 8500,
+                    "count": 1,
+                    "spritePath": "",
+                    "stock": 2
+                },
+                {
+                    "itemId": "itm_gear_set_old",
+                    "itemName": "旧时代精密齿轮组",
+                    "itemType": "材料",
+                    "price": 1200,
+                    "count": 5,
+                    "spritePath": "",
+                    "stock": 15
+                }
+            ]
+        },
+        "quest": {
+            "enabled": true,
+            "title": "深埋的共振",
+            "description": "蕾伊听到了废弃摩天大楼地基下传来的异常震动，她怀疑那是某种古老的动力源在泄露电荷，如果不去加固，整片区域都会被烧毁。",
+            "objective": "深入【废弃摩天大楼】B4层，利用蕾伊的电荷扳手稳定【过载发生器】，并带回3块【高纯度导电合金】。",
+            "rewards": {
+                "gold": 12000,
+                "exp": 8500,
+                "items": [
+                    {
+                        "itemId": "wpn_rei_wrench_replica",
+                        "itemName": "电荷扳手·仿制品",
+                        "count": 1
+                    }
+                ]
+            },
+            "tasks": []
+        }
+    },
+    "ext": {
+        "localization": {
+            "appearance": {
+                "zh": "粉色长双马尾在脑后晃动，额头上推着厚重的战术护目镜。她穿着一件沾有油渍的战术背心，口袋里塞满了保险丝。最引人注目的是她手中那把散发着微弱蓝光的电荷巨型扳手，那是她的武器，也是她的工具。",
+                "ja": "ピンクの長いツインテールが特徴的な少女。額には重厚なタクティカルゴーグルを上げている。オイル汚れのついたタクティカルベストのポケットにはヒューズが詰め込まれ、手には青い電光を放つ巨大なチャージレンチを握っている。",
+                "en": "Striking long pink twin-tails with heavy tactical goggles pushed up on her forehead. She wears a grease-stained tactical vest filled with fuses. Her most prominent feature is the massive electric-charged wrench that emits a faint blue glow."
+            },
+            "background": {
+                "zh": "出生在名为“齿轮墓场”的遗址，自幼在巨型金属构架中穿梭。蕾伊不需要说明书，仅凭引擎震动的频率就能诊断出机械故障。这种与生俱来的天赋让她成为了废土上受人尊敬的战车医生，但她更倾向于用武力解决那些威胁到平衡的废铁。",
+                "ja": "「歯車の墓場」と呼ばれる遺構で生まれ育ち、幼い頃から巨大な金属構造物の中を駆け回っていた。マニュアルを必要とせず、エンジンの振動だけで故障を診断できる天才。現在は荒野一の戦車ドクターとして知られている。",
+                "en": "Born in the 'Gear Graveyard' ruins, Rei grew up navigating colossal metal structures. She requires no manuals, diagnosing mechanical failures simply by the frequency of engine vibrations. This innate talent has made her the premier vehicle doctor of the wasteland."
+            },
+            "dialogues": {
+                "greeting": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona",
+                    "ja": "無駄口はいい。ピストンの鼓動を聞かせろ……チッ、リズムが狂ってる。こいつを虐待してるのはどいつだ？",
+                    "en": "Cut the chatter, let me hear your piston's pulse... Tsk, the frequency is off. You're mistreating this beauty."
+                },
+                "shopOpen": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona",
+                    "ja": "これらは旧時代の遺構から選び抜いたパーツだ。どの歯車もあんたの命より頑丈だぞ。",
+                    "en": "These parts are hand-picked from Old World ruins. Every single gear is more reliable than your own life."
+                },
+                "questHint": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona要么去解决那个麻烦，要么等着我们都被电焦。",
+                    "ja": "空気中の静電気がひどくなってる。あのトラブルを解決しに行くか、それとも全員丸焦げになるのを待つか、選びな。",
+                    "en": "The static in the air is getting heavy. Either go fix that mess, or wait for us all to be fried crisp."
+                }
+            }
+        },
+        "animationParams": "tactical_mechanic_girl_4dir",
+        "dialogueState": "stoic_professional",
+        "otherPayload": {
+            "serviceType": "heavy_modding",
+            "techLevel": 5,
+            "specialty": "EMP_damage"
+        }
+    }
+}

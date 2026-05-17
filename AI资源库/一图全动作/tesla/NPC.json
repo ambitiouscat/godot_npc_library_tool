@@ -1,0 +1,184 @@
+{
+    "schemaVersion": 1,
+    "meta": {
+        "id": "npc_electric_tesla_055",
+        "displayName": "“电花”特斯拉",
+        "style": "wasteland_scifi",
+        "category": "function",
+        "types": [
+            "function",
+            "merchant",
+            "companion_hacker"
+        ],
+        "description": "背负巨大蓄电池的电磁狂人。比起引擎的轰鸣，她更迷恋C装置代码运行时的蜂鸣声。",
+        "generator": "manual_template_v1",
+        "createdAt": "2026-04-18T10:00:00Z",
+        "updatedAt": "2026-04-18T10:00:00Z",
+        "tags": [
+            "程序员",
+            "电磁专家",
+            "C装置强化",
+            "静电炸毛"
+        ]
+    },
+    "assets": {
+        "spritePath": "./tesla_electric_sprite.png",
+        "thumbPath": "./tesla_electric_thumb.png"
+    },
+    "spritesheet": {
+        "layoutVersion": "yituquan_v1",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "columns": 8,
+        "rows": 12,
+        "margin": 0,
+        "spacing": 0,
+        "defaultFps": 10,
+        "animations": {
+            "idle_down": {
+                "row": 0,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            },
+            "walk_down": {
+                "row": 1,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            },
+            "static_burst": {
+                "row": 4,
+                "from": 0,
+                "to": 3,
+                "loop": true,
+                "note": "头发因静电炸毛的特效动画"
+            },
+            "hack_action": {
+                "row": 5,
+                "from": 0,
+                "to": 7,
+                "loop": false,
+                "note": "操作虚拟键盘进行黑客攻击"
+            },
+            "idle_up": {
+                "row": 6,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            },
+            "walk_up": {
+                "row": 7,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            }
+        }
+    },
+    "gameplay": {
+        "faction": "科技考古会",
+        "role": "c_unit_specialist",
+        "level": 32,
+        "stats": {
+            "hp": 950,
+            "attack": 210,
+            "defense": 65,
+            "moveSpeed": 2.5
+        },
+        "interaction": {
+            "canTalk": true,
+            "canTrade": true,
+            "questGiver": true
+        },
+        "skills": [
+            {
+                "name": "C装置过载",
+                "effect": "远程干扰敌方机械单位，使其陷入【系统崩溃】状态1回合，无法行动。",
+                "cooldown": 3
+            },
+            {
+                "name": "电压同步",
+                "effect": "全队战车电能量武器回充速度提升50%，并额外增加15%电能伤害。",
+                "type": "passive"
+            }
+        ],
+        "merchant": {
+            "enabled": true,
+            "shopItems": [
+                {
+                    "itemId": "c_unit_lightning_v3",
+                    "itemName": "“闪电”C装置改",
+                    "itemType": "战车电脑",
+                    "price": 18500,
+                    "count": 1,
+                    "spritePath": "",
+                    "stock": 1
+                },
+                {
+                    "itemId": "itm_battery_cell_ex",
+                    "itemName": "高能干电池包",
+                    "itemType": "消耗品",
+                    "price": 1200,
+                    "count": 5,
+                    "spritePath": "",
+                    "stock": 20
+                }
+            ]
+        },
+        "quest": {
+            "enabled": true,
+            "title": "幽灵代码的颤动",
+            "description": "特斯拉在旧时代的服务器废墟中追踪到一段自我复制的原始代码，她坚信那是人工智能的“灵魂碎片”。",
+            "objective": "深入【磁力塔】顶层，击败BOSS“防卫者1号”，并使用特斯拉提供的【空白存储卡】拷贝底层数据。",
+            "rewards": {
+                "gold": 12000,
+                "exp": 8500,
+                "items": [
+                    {
+                        "itemId": "acc_tesla_coil_pendant",
+                        "itemName": "特斯拉的磁感线圈",
+                        "count": 1,
+                        "note": "装备后可免疫电子干扰"
+                    }
+                ]
+            }
+        }
+    },
+    "ext": {
+        "localization": {
+            "appearance": {
+                "zh": "一名拥有乱糟糟银色短发的少女，瞳孔中闪烁着如同电路板般的微光。她背后的巨大蓄电池组沉重得惊人，蓝色的电弧不断在连线间跳跃，导致她的头发由于静电经常呈现“炸毛”状态。她穿着一件松松垮垮的程序员卫衣，兜里塞满了存储卡。",
+                "ja": "銀髪を短く刈り込んだ少女。背負った巨大なバッテリーパックからは常に青い電弧が飛び散り、静電気で彼女の髪はいつも逆立っている。オーバーサイズのパーカーのポケットにはメモリーカードが詰め込まれている。",
+                "en": "A young girl with messy short silver hair and eyes that shimmer like circuit boards. A massive battery pack is strapped to her back, with blue electric arcs jumping between the wires, causing her hair to constantly stand on end from static electricity."
+            },
+            "background": {
+                "zh": "特斯拉从小在废弃的机房长大，比起人类，她更擅长与二进制代码交流。她认为那些生锈的巨炮只是粗鄙的铁块，只有C装置内流动的算力才是战车的真魂。她一直在寻找一种能让战车彻底“觉醒”的终极算法。",
+                "ja": "廃墟となった電算室で育った彼女は、人間よりもバイナリコードとの対話を好む。戦車の真の魂は大砲ではなく、Cユニットの演算能力にあると信じており、戦車を覚醒させる究極のアルゴリズムを求めている。",
+                "en": "Raised in an abandoned server room, Tesla is better at communicating with binary code than with people. She believes the true soul of a tank lies not in its cannons, but in the computing power of its C-Unit."
+            },
+            "dialogues": {
+                "greeting": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona你听到了吗？那台C装置正在执行逻辑循环，它的心跳频率是3.2GHz，太完美了……",
+                    "ja": "シーッ……静かに！聞こえる？Cユニットが論理ループを実行してる……3.2GHzの鼓動、完璧だわ。",
+                    "en": "Shhh... be quiet! Do you hear that? The C-Unit is executing a logic loop... a 3.2GHz heartbeat, simply perfect."
+                },
+                "shopOpen": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona我有几段从军用卫星里扒下来的代码，足以让你的火控系统烧起来。",
+                    "ja": "その骨董品をアップグレードしたいの？軍事衛星からハッキングしたコードがあるわよ、火器管制システムを燃え上がらせるくらい強力なやつがね。",
+                    "en": "Looking for an upgrade? I've got some code ripped from a military satellite that'll make your fire-control system scream."
+                },
+                "questHint": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona帮我把数据带回来，快去！",
+                    "ja": "あの塔の電磁環境は魅力的すぎる……あそこはコードの墓場であり、新しい命のゆりかごよ。データを取ってきて、早く！",
+                    "en": "The electromagnetic environment in that tower is fascinating... it's a graveyard for code and a cradle for new life. Fetch that data for me, now!"
+                }
+            }
+        },
+        "animationParams": "floating_tech_variant",
+        "dialogueState": "excited_tech_talk",
+        "otherPayload": {
+            "serviceType": "c_unit_tuning",
+            "techLevel": 5
+        }
+    }
+}

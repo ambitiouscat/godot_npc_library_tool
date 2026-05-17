@@ -1,0 +1,211 @@
+{
+    "schemaVersion": 1,
+    "meta": {
+        "id": "npc_redrobot_1111",
+        "displayName": "红莲武装指挥官",
+        "style": "medieval",
+        "category": "combat",
+        "types": [
+            "combat"
+        ],
+        "description": "身着红莲型动力装甲的资深战地指挥官，负责高危环境下的战术引导。他是重型武装交互与近战格挡系统的技术导师，能够教导玩家如何利用装甲模组与恶劣环境进行深度博弈。",
+        "generator": "senior_writer_v2",
+        "createdAt": "2026-04-13T00:00:00Z",
+        "updatedAt": "2026-04-13T00:00:00Z",
+        "tags": [
+            "战地老兵",
+            "重装甲",
+            "近战专家",
+            "战术核心"
+        ]
+    },
+    "assets": {
+        "spritePath": "./sprite.png",
+        "thumbPath": "./thumb.png"
+    },
+    "spritesheet": {
+        "layoutVersion": "yituquan_v1",
+        "frameWidth": 21,
+        "frameHeight": 42,
+        "columns": 12,
+        "rows": 6,
+        "margin": 0,
+        "spacing": 0,
+        "defaultFps": 8,
+        "animations": {
+            "idle_down": {
+                "row": 2,
+                "from": 0,
+                "to": 5,
+                "loop": true
+            },
+            "walk_down": {
+                "row": 3,
+                "from": 0,
+                "to": 5,
+                "loop": true
+            },
+            "idle_left": {
+                "row": 2,
+                "from": 6,
+                "to": 11,
+                "loop": true
+            },
+            "walk_left": {
+                "row": 3,
+                "from": 6,
+                "to": 11,
+                "loop": true
+            },
+            "idle_right": {
+                "row": 2,
+                "from": 6,
+                "to": 11,
+                "loop": true
+            },
+            "walk_right": {
+                "row": 3,
+                "from": 6,
+                "to": 11,
+                "loop": true
+            },
+            "idle_up": {
+                "row": 1,
+                "from": 0,
+                "to": 5,
+                "loop": true
+            },
+            "walk_up": {
+                "row": 1,
+                "from": 6,
+                "to": 11,
+                "loop": true
+            },
+            "run_down": {
+                "row": 4,
+                "from": 0,
+                "to": 5,
+                "loop": true
+            },
+            "run_left": {
+                "row": 4,
+                "from": 6,
+                "to": 11,
+                "loop": true
+            },
+            "run_up": {
+                "row": 5,
+                "from": 0,
+                "to": 5,
+                "loop": true
+            }
+        }
+    },
+    "gameplay": {
+        "faction": "轨道联合防卫军",
+        "role": "combat_mage_senior",
+        "level": 21,
+        "stats": {
+            "hp": 920,
+            "attack": 142,
+            "defense": 76,
+            "moveSpeed": 118
+        },
+        "interaction": {
+            "canTalk": true,
+            "canTrade": false,
+            "questGiver": true
+        },
+        "combat": {
+            "enabled": true,
+            "aiArchetype": "agile_burst_mage",
+            "element": "arcane_fire",
+            "skills": [
+                {
+                    "skillId": "sk_tactical_blade_parry",
+                    "skillName": "战术短刃格挡",
+                    "cooldown": 4.0,
+                    "power": 1.2
+                },
+                {
+                    "skillId": "sk_armor_overload",
+                    "skillName": "装甲过载",
+                    "cooldown": 15.0,
+                    "power": 2.5
+                },
+                {
+                    "skillId": "sk_thermal_slash",
+                    "skillName": "热能重斩",
+                    "cooldown": 6.0,
+                    "power": 1.8
+                }
+            ]
+        },
+        "quest": {
+            "enabled": true,
+            "questId": "qst_academy_017",
+            "title": "失落的能源电池",
+            "description": "红莲武装指挥官的侦察无人机在穿越强电磁干扰区时，丢失了核心动力源。这导致前线哨所的防御力场减弱，必须尽快找回。",
+            "objective": "前往目标坐标，利用重型装甲的感应模块扫描电磁异常点，并在干扰区内击败围攻的机械生物，找回电池。",
+            "rewards": {
+                "gold": 5500,
+                "exp": 4800,
+                "items": [
+                    {
+                        "itemId": "ITEM_Mod_Battery",
+                        "itemName": "高容量等离子电池",
+                        "count": 1
+                    }
+                ]
+            },
+            "tasks": []
+        }
+    },
+    "ext": {
+        "librarySortPriority": 8,
+        "cardPreviewAnim": "idle_down",
+        "animationParams": "standard_humanoid_4dir",
+        "dialogueState": "first_meet_unlocked",
+        "localization": {
+            "appearance": {
+                "zh": "红莲武装指挥官穿着一套深红色的重型密封动力装甲。头盔配有深蓝色的单片战术护目镜，胸甲中心刻有战斗勋章。他的右臂装载了机械增强关节，左手反握一把高频率震动热能短刃。虽然甲胄上有密集的战斗划痕，但维护状态极佳，展现出工业级设计的严谨与力量感。",
+                "ja": "",
+                "en": ""
+            },
+            "background": {
+                "zh": "前联合防卫军特种兵团指挥官。在多次深空环境冲突中幸存。他主张“绝对防御即是最佳进攻”，擅长在复杂的地貌中利用地形掩护发起致命的反击。现在的他主要在基地负责教导新兵如何正确调试和使用重型装甲的各项交互协议。",
+                "ja": "",
+                "en": ""
+            },
+            "dialogues": {
+                "greeting": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona在战场上，由于维护疏忽导致的宕机是不可原谅的。",
+                    "ja": "",
+                    "en": ""
+                },
+                "shopOpen": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona感受你脚下的阻力，环境才是你最坚实的盾牌。",
+                    "ja": "",
+                    "en": ""
+                },
+                "questHint": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona干扰区内的信号只会保留不到五分钟，执行任务！",
+                    "ja": "",
+                    "en": ""
+                }
+            }
+        },
+        "spawnCoordinates": {
+            "mapId": "map_magic_academy_yard",
+            "x": 736,
+            "y": 420
+        },
+        "battleProfile": {
+            "engageRadius": 380,
+            "leashRadius": 640,
+            "preferredRange": 220
+        },
+        "otherPayload": {},
+        "projectPrivate": {}
+    }
+}

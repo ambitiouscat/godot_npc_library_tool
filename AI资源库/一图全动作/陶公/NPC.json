@@ -1,0 +1,168 @@
+{
+    "schemaVersion": 1,
+    "meta": {
+        "id": "npc_ancient_farmer_088",
+        "displayName": "“老烟枪”陶公",
+        "style": "gufeng",
+        "category": "function",
+        "types": [
+            "function",
+            "merchant"
+        ],
+        "description": "隐居在桃花源边缘的古怪老农，能用残破的竹简培育出在干旱中生长的“火精稻”。",
+        "generator": "manual_template_v1",
+        "createdAt": "2026-04-16T14:20:00Z",
+        "updatedAt": "2026-04-16T14:20:00Z",
+        "tags": [
+            "老农",
+            "隐士",
+            "五谷炼金"
+        ]
+    },
+    "assets": {
+        "spritePath": "./sprite.png",
+        "thumbPath": "./thumb.png"
+    },
+    "spritesheet": {
+        "layoutVersion": "yituquan_v1",
+        "frameWidth": 21,
+        "frameHeight": 42,
+        "columns": 8,
+        "rows": 12,
+        "margin": 0,
+        "spacing": 0,
+        "defaultFps": 5,
+        "animations": {
+            "idle_down": {
+                "row": 0,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            },
+            "walk_down": {
+                "row": 1,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            },
+            "idle_left": {
+                "row": 2,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            },
+            "walk_left": {
+                "row": 3,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            },
+            "idle_up": {
+                "row": 6,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            },
+            "walk_up": {
+                "row": 7,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            }
+        }
+    },
+    "gameplay": {
+        "faction": "桃源隐民",
+        "role": "herbalist_farmer",
+        "level": 30,
+        "stats": {
+            "hp": 2200,
+            "attack": 110,
+            "defense": 95,
+            "moveSpeed": 1.5
+        },
+        "interaction": {
+            "canTalk": true,
+            "canTrade": true,
+            "questGiver": true
+        },
+        "merchant": {
+            "enabled": true,
+            "shopItems": [
+                {
+                    "itemId": "food_fire_grain",
+                    "itemName": "火精稻谷",
+                    "itemType": "补给品",
+                    "price": 500,
+                    "count": 10,
+                    "spritePath": "",
+                    "stock": 50
+                },
+                {
+                    "itemId": "tool_bamboo_trap",
+                    "itemName": "精巧的捕兽竹夹",
+                    "itemType": "陷阱",
+                    "price": 1200,
+                    "count": 1,
+                    "spritePath": "",
+                    "stock": 5
+                }
+            ]
+        },
+        "quest": {
+            "enabled": true,
+            "title": "谷神祭的阻碍",
+            "description": "后山的野猪精近日偷吃了陶公珍藏的“九穗禾”种苗，若不夺回，今年的祭典将无法进行。",
+            "objective": "前往【后山竹林】，击败【野猪妖】，夺回【九穗禾种苗】包。",
+            "rewards": {
+                "gold": 8000,
+                "exp": 5000,
+                "items": [
+                    {
+                        "itemId": "acc_tao_pipe",
+                        "itemName": "陶公的青铜烟斗",
+                        "count": 1
+                    }
+                ]
+            },
+            "tasks": []
+        }
+    },
+    "ext": {
+        "localization": {
+            "appearance": {
+                "zh": "一位弯腰驼背的老汉，穿着洗得发白的粗麻布衣。他赤着脚，脚上沾满了新鲜的黄泥。他手里总是拎着一杆长长的青铜烟斗，吞云吐雾间，烟雾竟隐约凝聚成稻穗的形状。他的斗笠下遮着一双深邃的眼睛，仿佛能看透四季的轮转。",
+                "ja": "洗いざらしの麻布を纏った、腰の曲がった老人。裸足で、足元には常に新鮮な泥がついている。長い青銅の煙管を持ち、彼が吐き出す煙は稲穂の形を成すという。笠の下の瞳は深く、四季の移ろいを見通しているかのようだ。",
+                "en": "A hunched old man wearing faded hemp clothes. He is barefoot, with fresh yellow mud clinging to his feet. He always carries a long bronze pipe, and the smoke he exhales faintly takes the shape of rice ears. Beneath his conical hat, his deep eyes seem to perceive the rotation of the seasons."
+            },
+            "background": {
+                "zh": "曾是朝廷钦天监的农官，因不满权贵争斗，携带古书隐居乡野。他将毕生所学的星象与农耕结合，自创“五谷炼金术”。在这片动荡的土地上，他守护着最后的良田，不信鬼神，只信时令和手中的锄头。",
+                "ja": "かつては朝廷の農官であったが、権力争いを嫌い古書を手に隠居した。星読みと農耕を組み合わせた「五穀錬金術」を編み出す。この動乱の地で最後の良田を守り、神仏ではなく季節と己の鍬のみを信じている。",
+                "en": "Formerly an agricultural official of the Imperial Observatory, he retired to the countryside with ancient texts to escape political strife. He combined astrology with farming to create 'Five Grains Alchemy.' In these turbulent lands, he guards the last fertile fields, trusting only the seasons and his hoe."
+            },
+            "dialogues": {
+                "greeting": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona有话站远了说。",
+                    "ja": "若いの、その殺気でわしの田の生き物を驚かすでない。話があるなら離れて聞こう。",
+                    "en": "Young man, with that murderous aura, don't startle the spirits in my field. Stand back if you have words to say."
+                },
+                "shopOpen": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona我这里的谷子，一颗能顶三日的干粮，但价钱可不便宜。",
+                    "ja": "腹を満たしたいのか？わしの穀物は一粒で三日はもつぞ。だが、安くはない。",
+                    "en": "Looking to fill your stomach? A single grain of mine can last you three days, but it won't come cheap."
+                },
+                "questHint": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona你若能拿回来，老朽定有重谢。",
+                    "ja": "あの獣が奪ったのは種ではない、この地の生命そのものだ。取り戻してくれれば、礼は惜しまん。",
+                    "en": "What that beast stole wasn't just seedlings, but the vitality of this entire region. Bring them back, and I shall reward you handsomely."
+                }
+            }
+        },
+        "animationParams": "standard_humanoid_4dir",
+        "dialogueState": "neutral_intro",
+        "otherPayload": {
+            "serviceType": "herbal_medicine",
+            "techLevel": 3
+        }
+    }
+}

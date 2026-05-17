@@ -1,0 +1,156 @@
+{
+    "schemaVersion": 1,
+    "meta": {
+        "id": "npc_warlord_005",
+        "displayName": "子龙",
+        "style": "gufeng",
+        "category": "function",
+        "types": [
+            "ace_pilot",
+            "combat_expert"
+        ],
+        "description": "拥有白银涂装动力甲的突击专家，能在数以万计的防卫系统指令中找到唯一的漏洞。",
+        "generator": "manual_template_v1",
+        "createdAt": "2026-04-17T16:30:00Z",
+        "updatedAt": "2026-04-17T16:30:00Z",
+        "tags": [
+            "一身是胆",
+            "龙胆电磁枪",
+            "白甲单骑"
+        ]
+    },
+    "assets": {
+        "spritePath": "./zhaoyun_ace_sprite.png",
+        "thumbPath": "./zhaoyun_ace_thumb.png"
+    },
+    "spritesheet": {
+        "layoutVersion": "yituquan_v1",
+        "frameWidth": 21,
+        "frameHeight": 42,
+        "columns": 8,
+        "rows": 12,
+        "margin": 0,
+        "spacing": 0,
+        "defaultFps": 12,
+        "animations": {
+            "idle_down": {
+                "row": 0,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            },
+            "walk_down": {
+                "row": 1,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            },
+            "dash_attack": {
+                "row": 4,
+                "from": 0,
+                "to": 5,
+                "loop": false
+            },
+            "parry_pose": {
+                "row": 5,
+                "from": 0,
+                "to": 3,
+                "loop": true
+            }
+        }
+    },
+    "gameplay": {
+        "faction": "蜀汉集团",
+        "role": "infiltration_specialist",
+        "level": 58,
+        "stats": {
+            "hp": 4500,
+            "attack": 380,
+            "defense": 220,
+            "moveSpeed": 5.5
+        },
+        "interaction": {
+            "canTalk": true,
+            "canTrade": true,
+            "questGiver": true
+        },
+        "merchant": {
+            "enabled": true,
+            "shopItems": [
+                {
+                    "itemId": "mod_speed_booster",
+                    "itemName": "“白龙”推进器模块",
+                    "itemType": "载具插件",
+                    "price": 8800,
+                    "count": 1,
+                    "spritePath": "",
+                    "stock": 2
+                },
+                {
+                    "itemId": "itm_energy_core_stable",
+                    "itemName": "高稳定性能量核心",
+                    "itemType": "消耗品",
+                    "price": 1200,
+                    "count": 1,
+                    "spritePath": "",
+                    "stock": 5
+                }
+            ]
+        },
+        "quest": {
+            "enabled": true,
+            "title": "长坂坡的闪电突袭",
+            "description": "在上次撤退中，一个载有重要基因序列的培养舱被落在了敌方占领区。子龙需要你配合他进行一次高机动的干扰行动，以便他单身入阵将其夺回。",
+            "objective": "在【长坂坡外围】引爆三处诱饵炸弹，吸引曹氏无人机的注意力，持续3分钟。",
+            "rewards": {
+                "gold": 18000,
+                "exp": 15000,
+                "items": [
+                    {
+                        "itemId": "wpn_dragon_spear_lite",
+                        "itemName": "龙胆伸缩枪·试作型",
+                        "count": 1
+                    }
+                ]
+            },
+            "tasks": []
+        }
+    },
+    "ext": {
+        "localization": {
+            "appearance": {
+                "zh": "全身覆盖着流线型的白银色外骨骼甲片，头盔面罩上反射着冷冽的蓝光。他背负着一柄能够折叠的电磁伸缩长枪，腰间挂着数枚高频振动匣。他的动作极其干净利落，仿佛经过了某种神经反射增强手术，即便静止不动也给人一种随时会化作残影的压迫感。",
+                "ja": "流線型の白銀の外骨格を全身に纏い、ヘルメットのバイザーには冷たいブルーの光が反射している。背中には折り畳み式の電磁伸縮長槍を背負い、腰には高周波振動カートリッジを数個ぶら下げている。その動きは極めて洗練されており、静止していても残像を残して消えそうな圧迫感がある。",
+                "en": "Clad in streamlined silver-white exoskeleton plates, his helmet visor reflects a cold blue light. He carries a folding electromagnetic telescopic spear on his back and several high-frequency vibration cartridges on his belt. His movements are surgically precise, suggesting neural reflex enhancement surgery, giving off an aura that he could turn into a blur at any moment."
+            },
+            "background": {
+                "zh": "原为北方军区的顶级测试飞行员，后因无法认同其非人道的实验而投奔玄德。在著名的“长坂坡网络封锁战”中，他单人单机突入敌方主干网，在七进七出的过程中不仅救出了关键的原始代码（阿斗），还全身而退。他被公认为蜀汉集团中最稳定、最可靠的执行者。",
+                "ja": "元は北方軍区のトップテストパイロットだったが、非人道的な実験に反対し玄徳の下へ走った。有名な「長坂坡ネットワーク封鎖戦」では、単騎で敵の基幹網に突入。七度の突撃を経て重要なオリジナルコード（阿斗）を救出しただけでなく、無傷で生還した。蜀漢グループで最も安定し、信頼できる実行者として知られている。",
+                "en": "Originally a top test pilot for the Northern Military District, he defected to Xuande after refusing to participate in inhumane experiments. During the famous 'Changban Bridge Network Lockdown,' he solo-dived into the enemy's mainframe, rescuing the critical original code (Adou) and escaping unscathed after seven incursions. He is recognized as the most stable and reliable operative in the Shu faction."
+            },
+            "dialogues": {
+                "greeting": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona只要指令明确，没有我冲不破的防线。",
+                    "ja": "常山の趙子龍、命を受けてここに。指令さえ明確ならば、私が突破できぬ防壁などありはしません。",
+                    "en": "Zhao Zilong of Changshan, awaiting orders. As long as the objective is clear, there is no defense line I cannot breach."
+                },
+                "shopOpen": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona需要优化你的推进系统吗？",
+                    "ja": "速さこそが生き残るための唯一の法則です。推進システムの最適化が必要ですか？",
+                    "en": "Speed is the only law of survival. Do you need to optimize your propulsion system?"
+                },
+                "questHint": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona请在侧翼为我制造混乱，剩下的交给我。",
+                    "ja": "例え数万の敵がいようとも、私は行きます。側面に混乱を巻き起こしてください。あとは私が引き受けましょう。",
+                    "en": "Though tens of thousands stand against me, I shall go. Create a distraction on the flank; I will handle the rest."
+                }
+            }
+        },
+        "animationParams": "high_speed_striker_humanoid",
+        "dialogueState": "disciplined_loyal",
+        "otherPayload": {
+            "serviceType": "reflex_enhancement",
+            "techLevel": 4
+        }
+    }
+}

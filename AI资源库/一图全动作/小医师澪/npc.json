@@ -1,0 +1,195 @@
+{
+    "schemaVersion": 1,
+    "meta": {
+        "id": "npc_physician_201",
+        "displayName": "小医师澪",
+        "style": "gufeng",
+        "category": "merchant",
+        "types": [
+            "merchant"
+        ],
+        "description": "战乱年代里坚持义诊的年轻医师，在青石镇经营小诊所，为落魄武士疗伤续命。",
+        "generator": "senior_writer_v2",
+        "createdAt": "2026-04-13T00:00:00Z",
+        "updatedAt": "2026-04-13T00:00:00Z",
+        "tags": [
+            "古风",
+            "merchant",
+            "诊所",
+            "义诊",
+            "异色瞳"
+        ]
+    },
+    "assets": {
+        "spritePath": "./sprite.png",
+        "thumbPath": "./thumb.png"
+    },
+    "spritesheet": {
+        "layoutVersion": "yituquan_v1",
+        "frameWidth": 21,
+        "frameHeight": 42,
+        "columns": 12,
+        "rows": 6,
+        "margin": 0,
+        "spacing": 0,
+        "defaultFps": 8,
+        "animations": {
+            "idle_down": {
+                "row": 2,
+                "from": 0,
+                "to": 5,
+                "loop": true
+            },
+            "walk_down": {
+                "row": 3,
+                "from": 0,
+                "to": 5,
+                "loop": true
+            },
+            "idle_left": {
+                "row": 2,
+                "from": 6,
+                "to": 11,
+                "loop": true
+            },
+            "walk_left": {
+                "row": 3,
+                "from": 6,
+                "to": 11,
+                "loop": true
+            },
+            "idle_right": {
+                "row": 2,
+                "from": 6,
+                "to": 11,
+                "loop": true
+            },
+            "walk_right": {
+                "row": 3,
+                "from": 6,
+                "to": 11,
+                "loop": true
+            },
+            "idle_up": {
+                "row": 1,
+                "from": 0,
+                "to": 5,
+                "loop": true
+            },
+            "walk_up": {
+                "row": 1,
+                "from": 6,
+                "to": 11,
+                "loop": true
+            },
+            "run_down": {
+                "row": 4,
+                "from": 0,
+                "to": 5,
+                "loop": true
+            },
+            "run_left": {
+                "row": 4,
+                "from": 6,
+                "to": 11,
+                "loop": true
+            },
+            "run_up": {
+                "row": 5,
+                "from": 0,
+                "to": 5,
+                "loop": true
+            }
+        }
+    },
+    "gameplay": {
+        "faction": "青石镇诊所",
+        "role": "healer_merchant",
+        "level": 14,
+        "stats": {
+            "hp": 680,
+            "attack": 28,
+            "defense": 75,
+            "moveSpeed": 92
+        },
+        "interaction": {
+            "canTalk": true,
+            "canTrade": true,
+            "questGiver": false
+        },
+        "merchant": {
+            "enabled": true,
+            "shopItems": [
+                {
+                    "itemId": "itm_healing_ointment",
+                    "itemName": "疗伤药膏",
+                    "itemType": "消耗品",
+                    "price": 20,
+                    "count": 1,
+                    "spritePath": "",
+                    "stock": -1,
+                    "description": "以草药与松脂熬制，能快速缓解刀伤与旧伤疼痛。"
+                }
+            ]
+        },
+        "quest": {
+            "enabled": false,
+            "questId": "",
+            "title": "",
+            "description": "",
+            "objective": "",
+            "rewards": {
+                "gold": 0,
+                "exp": 0,
+                "items": []
+            },
+            "tasks": []
+        }
+    },
+    "ext": {
+        "librarySortPriority": 0,
+        "cardPreviewAnim": "idle_down",
+        "animationParams": "standard_humanoid_4dir",
+        "dialogueState": "first_meet_unlocked",
+        "localization": {
+            "appearance": {
+                "zh": "她有一头清冷的浅绿色长发，常以木簪半束在脑后，发尾垂到腰际。最醒目的是异色瞳：左眼澄蓝如晨雾溪水，右眼赤红似晚霞余烬。她穿着改良医袍与轻甲护肩，腰间挂着药囊、针包与小药瓶，举止温和却利落，像是随时能在战后巷口搭起一处临时医棚。",
+                "ja": "",
+                "en": ""
+            },
+            "background": {
+                "zh": "在武士割据的动荡年代，澪独自来到青石镇开设小诊所。她不问出身与立场，只问伤口是否还在流血。许多落魄武士付不起诊金，她便以义诊与低价药膏支撑他们活下去。镇民都知道，这位年轻医师宁可自己少吃一顿，也不会让重伤者被拒之门外。",
+                "ja": "",
+                "en": ""
+            },
+            "dialogues": {
+                "greeting": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona别、别害怕…… 我、我会轻轻帮您处理的……",
+                    "ja": "",
+                    "en": ""
+                },
+                "shopOpen": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona",
+                    "ja": "",
+                    "en": ""
+                },
+                "questHint": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona",
+                    "ja": "",
+                    "en": ""
+                }
+            }
+        },
+        "spawnCoordinates": {
+            "mapId": "map_qingshi_town",
+            "x": 640,
+            "y": 512
+        },
+        "shopSystem": {
+            "enabled": true,
+            "presetId": "npc_library_tool_default_shop_v1"
+        },
+        "otherPayload": {},
+        "projectPrivate": {}
+    }
+}

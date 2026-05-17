@@ -1,0 +1,176 @@
+{
+    "schemaVersion": 1,
+    "meta": {
+        "id": "npc_zombie_nurse_007",
+        "displayName": "“缝合天使”艾琳",
+        "style": "wasteland_scifi",
+        "category": "function",
+        "types": [
+            "function",
+            "healer",
+            "merchant"
+        ],
+        "description": "半人半尸的战地护士，游走于生死边缘，擅长用充满血腥味的手法‘缝补’活人。",
+        "generator": "manual_template_v2",
+        "createdAt": "2026-04-22T14:00:00Z",
+        "updatedAt": "2026-04-22T14:00:00Z",
+        "tags": [
+            "僵尸",
+            "护士",
+            "医疗改装",
+            "诡异"
+        ]
+    },
+    "assets": {
+        "spritePath": "./irene_nurse_sprite.png",
+        "thumbPath": "./irene_nurse_thumb.png"
+    },
+    "spritesheet": {
+        "layoutVersion": "yituquan_v1",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "columns": 8,
+        "rows": 12,
+        "margin": 0,
+        "spacing": 0,
+        "defaultFps": 6,
+        "animations": {
+            "idle_down": {
+                "row": 0,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            },
+            "walk_down": {
+                "row": 1,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            },
+            "idle_left": {
+                "row": 2,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            },
+            "walk_left": {
+                "row": 3,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            },
+            "idle_up": {
+                "row": 6,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            },
+            "walk_up": {
+                "row": 7,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            },
+            "action_medical": {
+                "row": 10,
+                "from": 0,
+                "to": 5,
+                "loop": false
+            }
+        }
+    },
+    "gameplay": {
+        "faction": "无名冢",
+        "role": "field_medic",
+        "level": 25,
+        "stats": {
+            "hp": 2800,
+            "attack": 85,
+            "defense": 60,
+            "moveSpeed": 1.8
+        },
+        "interaction": {
+            "canTalk": true,
+            "canTrade": true,
+            "questGiver": true
+        },
+        "merchant": {
+            "enabled": true,
+            "shopItems": [
+                {
+                    "itemId": "itm_zombie_bile",
+                    "itemName": "高浓度丧尸胆汁",
+                    "itemType": "炼金素材",
+                    "price": 1200,
+                    "count": 1,
+                    "spritePath": "",
+                    "stock": 5
+                },
+                {
+                    "itemId": "itm_rusty_scalpel",
+                    "itemName": "锈蚀的手术刀",
+                    "itemType": "近战武器",
+                    "price": 4500,
+                    "count": 1,
+                    "spritePath": "",
+                    "stock": 1
+                }
+            ]
+        },
+        "quest": {
+            "enabled": true,
+            "title": "鲜活的素材",
+            "description": "艾琳的药剂用完了，她需要一种变异掠夺者的活体脊髓。虽然她语气温和，但眼神里透出的饥渴让你不寒而栗。",
+            "objective": "前往【寂静医院】地下室，狩猎“暴君”变异体，带回其【新鲜的脊髓标本】。",
+            "rewards": {
+                "gold": 8000,
+                "exp": 12000,
+                "items": [
+                    {
+                        "itemId": "acc_undead_serum",
+                        "itemName": "半尸人血清（永久提升抗性）",
+                        "count": 1
+                    }
+                ]
+            },
+            "tasks": []
+        }
+    },
+    "ext": {
+        "localization": {
+            "appearance": {
+                "zh": "她穿着一件早已看不出底色的破烂护士服，半张脸被泛黄的绷带包裹，露出的左眼闪烁着不详的微弱红光。她提着一个沉重的生锈急救箱，每走一步，身上都会散发出一种混合着福尔马林与腐肉的味道。尽管她步履蹒跚，但手中的注射器却稳得惊人。",
+                "ja": "ぼろぼろの看護師の制服を着た女性。顔の半分は包帯で覆われ、左目は不気味な赤い光を放っている。錆びた救急箱を持ち、歩くたびにホルマリンと腐敗臭が漂う。",
+                "en": "She wears a tattered nurse's uniform stained with unidentifiable fluids. Half of her face is wrapped in yellowed bandages, leaving one glowing red eye visible. She carries a heavy, rusted medical kit, emitting a scent of formaldehyde and decay."
+            },
+            "background": {
+                "zh": "艾琳曾是灾变中心第一医院的模范护士。在被感染后，她凭借极强的意志力保持了一部分人性。她认为死亡并非终点，而是一种可以被“缝补”的机械故障。她不属于人类，也不属于丧尸，只是在这个绝望的时代里，收割着名为“医疗费”的生存物资。",
+                "ja": "かつては模範的な看護師だったが、感染後に意志の力で理性を保っている。死は終わりではなく、修理可能な「故障」だと信じている。人間でもゾンビでもない、孤独な治療者。",
+                "en": "Once a model nurse, Irene retained her sanity through sheer willpower after being infected. She views death not as an end, but as a 'mechanical failure' that can be stitched back together."
+            },
+            "dialogues": {
+                "greeting": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona呵呵，这层皮要是烂了，我得给你换块更好看的……",
+                    "ja": "動かないで、いい子ね……傷口を見せて。腐り落ちる前に、もっとマシな皮膚を縫い付けてあげるわ。",
+                    "en": "Don't struggle, dear... let me see that wound. If this skin rots away, I'll have to stitch on something... prettier."
+                },
+                "shopOpen": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona",
+                    "ja": "この薬は痛みを忘れさせてくれるわ。少しだけ体温が下がるけれど、気にしないで。",
+                    "en": "These serums will make you forget the pain, though your body temperature might drop a little."
+                },
+                "questHint": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona去帮我取回来，我会把你缝得比以前更结实。",
+                    "ja": "新鮮な脊髄……まだあの中で脈打っているわ。持ってきてくれたら、あなたをもっと丈夫に作り替えてあげる。",
+                    "en": "That fresh spinal cord... it's still pulsing inside that strong body. Bring it to me, and I'll stitch you back stronger than ever."
+                }
+            }
+        },
+        "animationParams": "humanoid_zombie_stagger",
+        "dialogueState": "eerie_friendly",
+        "otherPayload": {
+            "serviceType": "life_recovery_and_mutation",
+            "techLevel": 4
+        }
+    }
+}

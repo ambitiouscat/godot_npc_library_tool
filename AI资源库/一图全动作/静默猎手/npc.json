@@ -1,0 +1,213 @@
+{
+    "schemaVersion": 1,
+    "meta": {
+        "id": "npc_lionel_402",
+        "displayName": "静默猎手",
+        "style": "wasteland_scifi",
+        "category": "combat",
+        "types": [
+            "combat"
+        ],
+        "description": "杀戮尖塔资深猎手猎人，敏捷型毒刃飞刀猎手，擅长游走突袭与持续毒伤。",
+        "generator": "senior_writer_v2",
+        "createdAt": "2026-04-13T00:00:00Z",
+        "updatedAt": "2026-04-13T00:00:00Z",
+        "tags": [
+            "杀戮尖塔",
+            "猎人",
+            "猎手",
+            "毒刃",
+            "飞刀",
+            "敏捷型"
+        ]
+    },
+    "assets": {
+        "spritePath": "./sprite.png",
+        "thumbPath": "./thumb.png"
+    },
+    "spritesheet": {
+        "layoutVersion": "yituquan_v1",
+        "frameWidth": 21,
+        "frameHeight": 42,
+        "columns": 12,
+        "rows": 6,
+        "margin": 0,
+        "spacing": 0,
+        "defaultFps": 8,
+        "animations": {
+            "idle_down": {
+                "row": 2,
+                "from": 0,
+                "to": 5,
+                "loop": true
+            },
+            "walk_down": {
+                "row": 3,
+                "from": 0,
+                "to": 5,
+                "loop": true
+            },
+            "idle_left": {
+                "row": 2,
+                "from": 6,
+                "to": 11,
+                "loop": true
+            },
+            "walk_left": {
+                "row": 3,
+                "from": 6,
+                "to": 11,
+                "loop": true
+            },
+            "idle_right": {
+                "row": 2,
+                "from": 6,
+                "to": 11,
+                "loop": true
+            },
+            "walk_right": {
+                "row": 3,
+                "from": 6,
+                "to": 11,
+                "loop": true
+            },
+            "idle_up": {
+                "row": 1,
+                "from": 0,
+                "to": 5,
+                "loop": true
+            },
+            "walk_up": {
+                "row": 1,
+                "from": 6,
+                "to": 11,
+                "loop": true
+            },
+            "run_down": {
+                "row": 4,
+                "from": 0,
+                "to": 5,
+                "loop": true
+            },
+            "run_left": {
+                "row": 4,
+                "from": 6,
+                "to": 11,
+                "loop": true
+            },
+            "run_up": {
+                "row": 5,
+                "from": 0,
+                "to": 5,
+                "loop": true
+            }
+        }
+    },
+    "gameplay": {
+        "faction": "杀戮尖塔静默猎手团",
+        "role": "hunter_rogue_elite",
+        "level": 21,
+        "stats": {
+            "hp": 780,
+            "attack": 165,
+            "defense": 58,
+            "moveSpeed": 145
+        },
+        "interaction": {
+            "canTalk": true,
+            "canTrade": false,
+            "questGiver": true
+        },
+        "combat": {
+            "enabled": true,
+            "aiArchetype": "agile_poison_hunter",
+            "element": "poison_blade",
+            "skills": [
+                {
+                    "skillId": "sk_knife_volley",
+                    "skillName": "飞刀乱射",
+                    "cooldown": 3.0,
+                    "power": 1.1
+                },
+                {
+                    "skillId": "sk_poison_strike",
+                    "skillName": "毒刃突袭",
+                    "cooldown": 7.5,
+                    "power": 1.7
+                },
+                {
+                    "skillId": "sk_dodge_step",
+                    "skillName": "闪避闪步",
+                    "cooldown": 4.5,
+                    "power": 0.0
+                }
+            ]
+        },
+        "quest": {
+            "enabled": true,
+            "questId": "qst_spire_023",
+            "title": "尖塔猎刃筹备",
+            "description": "莉诺尔在筹备尖塔深层狩猎装备，需要收集毒囊强化飞刀与毒刃，提升狩猎效率。",
+            "objective": "前往【尖塔腐坏回廊】击败剧毒魔物，收集 5 枚【尖塔毒囊】交给莉诺尔。",
+            "rewards": {
+                "gold": 2100,
+                "exp": 2500,
+                "items": [
+                    {
+                        "itemId": "acc_hunter_charm",
+                        "itemName": "猎手毒刃护符",
+                        "count": 1
+                    }
+                ]
+            },
+            "tasks": []
+        }
+    },
+    "ext": {
+        "librarySortPriority": 8,
+        "cardPreviewAnim": "idle_down",
+        "animationParams": "standard_humanoid_4dir",
+        "dialogueState": "first_meet_unlocked",
+        "localization": {
+            "appearance": {
+                "zh": "莉诺尔身形干练敏捷，银灰色短发利落束起，身披破风猎手斗篷，腰间挂满飞刀袋与毒刃匕首，脚踩防滑猎靴。眼神锐利机敏，行动迅捷无声，自带猎手独有的警觉与飒爽。",
+                "ja": "",
+                "en": ""
+            },
+            "background": {
+                "zh": "莉诺尔是遗忘之塔资深猎手猎人，专精飞刀速攻与毒刃持续伤害，凭借极致闪避与游走输出称霸尖塔中层。她乐于指导新人猎手，偏爱传授灵活走位、毒伤叠加的实战技巧，是新人最可靠的狩猎向导。",
+                "ja": "",
+                "en": ""
+            },
+            "dialogues": {
+                "greeting": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona想在尖塔活下去，先跟我练练飞刀和走位吧！",
+                    "ja": "",
+                    "en": ""
+                },
+                "shopOpen": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona先帮我办点小事～",
+                    "ja": "",
+                    "en": ""
+                },
+                "questHint": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona",
+                    "ja": "",
+                    "en": ""
+                }
+            }
+        },
+        "spawnCoordinates": {
+            "mapId": "map_spire_hunter_camp",
+            "x": 736,
+            "y": 420
+        },
+        "battleProfile": {
+            "engageRadius": 420,
+            "leashRadius": 680,
+            "preferredRange": 260
+        },
+        "otherPayload": {},
+        "projectPrivate": {}
+    }
+}

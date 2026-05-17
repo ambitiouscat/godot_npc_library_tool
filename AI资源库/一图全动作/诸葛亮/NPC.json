@@ -1,0 +1,150 @@
+{
+    "schemaVersion": 1,
+    "meta": {
+        "id": "npc_warlord_004",
+        "displayName": "孔明",
+        "style": "gufeng",
+        "category": "function",
+        "types": [
+            "strategist",
+            "tech_sage"
+        ],
+        "description": "蜀汉集团的最高技术长官，据说他拥有能计算未来48小时风向与敌方行动的量子大脑。",
+        "generator": "manual_template_v1",
+        "createdAt": "2026-04-17T16:15:00Z",
+        "updatedAt": "2026-04-17T16:15:00Z",
+        "tags": [
+            "八阵图协议",
+            "羽扇发射器",
+            "奇门算法"
+        ]
+    },
+    "assets": {
+        "spritePath": "./zhuge_sage_sprite.png",
+        "thumbPath": "./zhuge_sage_thumb.png"
+    },
+    "spritesheet": {
+        "layoutVersion": "yituquan_v1",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "columns": 8,
+        "rows": 12,
+        "margin": 0,
+        "spacing": 0,
+        "defaultFps": 6,
+        "animations": {
+            "idle_down": {
+                "row": 0,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            },
+            "cast_spell": {
+                "row": 4,
+                "from": 0,
+                "to": 15,
+                "loop": false
+            },
+            "float_idle": {
+                "row": 8,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            }
+        }
+    },
+    "gameplay": {
+        "faction": "蜀汉集团",
+        "role": "grand_strategist",
+        "level": 75,
+        "stats": {
+            "hp": 3000,
+            "attack": 650,
+            "defense": 80,
+            "moveSpeed": 2.8
+        },
+        "interaction": {
+            "canTalk": true,
+            "canTrade": true,
+            "questGiver": true
+        },
+        "merchant": {
+            "enabled": true,
+            "shopItems": [
+                {
+                    "itemId": "itm_drone_bagua",
+                    "itemName": "“八卦”侦察无人机",
+                    "itemType": "战术道具",
+                    "price": 5500,
+                    "count": 1,
+                    "spritePath": "",
+                    "stock": 2
+                },
+                {
+                    "itemId": "itm_blueprint_crossbow",
+                    "itemName": "蓝图：元戎连弩（能量型）",
+                    "itemType": "设计图",
+                    "price": 25000,
+                    "count": 1,
+                    "spritePath": "",
+                    "stock": 1
+                }
+            ]
+        },
+        "quest": {
+            "enabled": true,
+            "title": "东风的底层逻辑",
+            "description": "为了在赤壁废墟干扰曹氏重工的卫星定位，孔明需要三枚“气象节点传感器”来激活覆盖全域的电子风暴。",
+            "objective": "前往【东平原】，将【气象传感器】部署在三个坐标点，并抵御防卫机器人的干扰。",
+            "rewards": {
+                "gold": 35000,
+                "exp": 25000,
+                "items": [
+                    {
+                        "itemId": "acc_crane_feather_fan",
+                        "itemName": "折叠式羽扇天线",
+                        "count": 1
+                    }
+                ]
+            },
+            "tasks": []
+        }
+    },
+    "ext": {
+        "localization": {
+            "appearance": {
+                "zh": "他穿着一件流线型的白色纳米织物长袍，边缘闪烁着代表数据流的微弱荧光。手中那柄标志性的羽扇其实是某种多功能终端，由二十四根超导碳纤维组成。他并不行走，而是依靠身后的反重力装置悬浮在地面上方几厘米处，双眼深处不断闪烁着复杂的逻辑运算流。",
+                "ja": "データフローを示す微かな蛍光を放つ、流線型の白いナノ織物のローブを纏っている。象徴的な羽扇は、実は24本の超電導カーボンファイバーで構成された多機能端末である。彼は歩くことはなく、反重力装置で地上数センチを浮遊し、瞳の奥では複雑な論理演算が常に明滅している。",
+                "en": "Clad in a streamlined white nano-fabric robe with edges flickering with data-stream fluorescence. His iconic feather fan is actually a multi-functional terminal composed of twenty-four superconductive carbon fiber strips. He doesn't walk, but hovers centimeters above the ground via an anti-gravity device, with complex logical calculations constantly flashing deep in his eyes."
+            },
+            "background": {
+                "zh": "曾是深山中隐居的顶级黑客与系统架构师，玄德三顾其“茅庐电子站”才请其出山。他开发了名为“八阵图”的动态防御算法，让蜀汉在资源匮乏的情况下多次抵御了大规模网络攻击。他始终认为，乱世的终结不仅需要武力，更需要一套能自我修复的社会逻辑。",
+                "ja": "かつて深山に隠遁していた天才ハッカー兼システムアーキテクト。玄徳が三度にわたり彼の電子ログハウスを訪れたことで出陣を決意した。彼は「八陣図」と呼ばれる動的防御アルゴリズムを開発し、限られたリソースで蜀漢を大規模サイバー攻撃から守り抜いた。彼は、乱世の終結には武力だけでなく、自己修復可能な社会ロジックが必要だと信じている。",
+                "en": "Once a reclusive top-tier hacker and system architect. Xuande visited his 'Humble Data-Cottage' three times before convincing him to join. He developed the 'Eight Formations' dynamic defense algorithm, allowing the resource-starved Shu faction to repel massive cyber-attacks. He believes ending the chaos requires not just force, but a self-healing social logic."
+            },
+            "dialogues": {
+                "greeting": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona此番行动，胜率已提升至97.4%。",
+                    "ja": "万事準備は整いました。あとは貴殿の参加を待つのみ。今回の作戦、勝率は既に97.4%まで上昇しております。",
+                    "en": "All is prepared, save for your arrival. For this operation, the probability of victory has already risen to 97.4%."
+                },
+                "shopOpen": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona这里的每一张蓝图，都可能改写战场的参数。",
+                    "ja": "知識と技術は流動的であるべきです。ここにある設計図の一枚一枚が、戦場のパラメータを書き換えるでしょう。",
+                    "en": "Knowledge and technology must flow. Every blueprint here has the potential to rewrite the battlefield parameters."
+                },
+                "questHint": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona请务必在此之前将节点部署完毕。",
+                    "ja": "今日の申の刻には必ず電磁嵐が発生します。それまでにノードの配置を完了させてください。",
+                    "en": "I have calculated that an electromagnetic storm will occur at the hour of the Monkey. Ensure the nodes are deployed before then."
+                }
+            }
+        },
+        "animationParams": "floating_caster_humanoid",
+        "dialogueState": "calculating_calm",
+        "otherPayload": {
+            "serviceType": "strategic_support",
+            "techLevel": 10
+        }
+    }
+}

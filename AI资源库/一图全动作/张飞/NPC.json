@@ -1,0 +1,156 @@
+{
+    "schemaVersion": 1,
+    "meta": {
+        "id": "npc_warlord_003",
+        "displayName": "翼德",
+        "style": "gufeng",
+        "category": "function",
+        "types": [
+            "vanguard",
+            "heavy_specialist"
+        ],
+        "description": "性格火爆的重装改造人，拥有能震碎电子耳膜的咆哮，以及足以贯穿坦克的蛇矛热能枪。",
+        "generator": "manual_template_v1",
+        "createdAt": "2026-04-17T16:00:00Z",
+        "updatedAt": "2026-04-17T16:00:00Z",
+        "tags": [
+            "万人敌",
+            "长坂坡协议",
+            "重火器"
+        ]
+    },
+    "assets": {
+        "spritePath": "./zhangfei_warlord_sprite.png",
+        "thumbPath": "./zhangfei_warlord_thumb.png"
+    },
+    "spritesheet": {
+        "layoutVersion": "yituquan_v1",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "columns": 8,
+        "rows": 12,
+        "margin": 0,
+        "spacing": 0,
+        "defaultFps": 10,
+        "animations": {
+            "idle_down": {
+                "row": 0,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            },
+            "walk_down": {
+                "row": 1,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            },
+            "attack_heavy": {
+                "row": 4,
+                "from": 0,
+                "to": 11,
+                "loop": false
+            },
+            "roar_buff": {
+                "row": 5,
+                "from": 0,
+                "to": 7,
+                "loop": false
+            }
+        }
+    },
+    "gameplay": {
+        "faction": "蜀汉集团",
+        "role": "demolition_expert",
+        "level": 55,
+        "stats": {
+            "hp": 12000,
+            "attack": 580,
+            "defense": 240,
+            "moveSpeed": 3.2
+        },
+        "interaction": {
+            "canTalk": true,
+            "canTrade": true,
+            "questGiver": true
+        },
+        "merchant": {
+            "enabled": true,
+            "shopItems": [
+                {
+                    "itemId": "ammo_high_explosive_v3",
+                    "itemName": "“燕人”特制高爆弹",
+                    "itemType": "弹药",
+                    "price": 800,
+                    "count": 20,
+                    "spritePath": "",
+                    "stock": 5
+                },
+                {
+                    "itemId": "drink_strong_alcohol_bio",
+                    "itemName": "高纯度生物燃油（饮用型）",
+                    "itemType": "消耗品",
+                    "price": 120,
+                    "count": 1,
+                    "spritePath": "",
+                    "stock": 10
+                }
+            ]
+        },
+        "quest": {
+            "enabled": true,
+            "title": "断桥的余响",
+            "description": "翼德在长坂桥撤退时，为了阻断追兵，引爆了心爱的重型音波炮。他需要你从废墟中找回损坏的“蛇矛核心”进行重修。",
+            "objective": "前往【长坂大桥废墟】，在高辐射区域挖掘并回收【损坏的丈八蛇矛驱动器】。",
+            "rewards": {
+                "gold": 12000,
+                "exp": 9000,
+                "items": [
+                    {
+                        "itemId": "part_engine_booster_thunder",
+                        "itemName": "雷鸣喷射器",
+                        "count": 1
+                    }
+                ]
+            },
+            "tasks": []
+        }
+    },
+    "ext": {
+        "localization": {
+            "appearance": {
+                "zh": "豹头环眼，满脸钢针般的胡须。他赤裸着上身，显露出近乎疯狂的机械肌肉植入体，背部插着数根不断排气的散热管。他手中握着一柄复合结构的“丈八蛇矛”，尖端布满了高压放电装置，每走一步地面都会微微震颤。",
+                "ja": "豹のような鋭い目と針金のような髭。上半身を晒し、狂気的なまでのサイバネティクス筋肉を移植している。背中からは排熱管が伸び、蒸気が噴き出す。手には高圧放電装置を備えた「丈八蛇矛」を握り、歩くたびに大地が震える。",
+                "en": "With a leopard-like glare and a face full of steel-needle stubble. He is shirtless, revealing frantic mechanical muscle implants and several cooling vents protruding from his back. He grips a composite 'Eight-foot Serpent Spear' bristling with high-voltage discharge prongs, making the ground tremble with every step."
+            },
+            "background": {
+                "zh": "曾经经营着连锁屠宰工厂与机油庄园，但在乱世中他选择了毁掉一切跟随大哥。他的脾气如同他那不稳定的热核动力源一样一点就着。尽管看起来粗鲁，但他对复杂的爆炸学有着惊人的天赋。据说他在长坂桥的一声怒吼，直接黑掉了对方整支先遣队的指挥系统。",
+                "ja": "かつては屠殺工場とオイル農園を経営していたが、乱世において全てを焼き払い兄に従った。その性格は不安定な熱核動力源のように火がつきやすい。粗暴に見えるが、複雑な爆発物学において驚異的な才能を持つ。長坂橋での咆哮は、敵の指揮システムを直接ハッキングしたという伝説がある。",
+                "en": "Once ran a chain of slaughterhouses and oil estates, but chose to burn it all down to follow his elder brother. His temper is as volatile as his unstable thermonuclear power core. Despite his crude appearance, he has a genius for complex explosives. Legend says his roar at Changban Bridge directly hacked and shut down the enemy's entire vanguard command system."
+            },
+            "dialogues": {
+                "greeting": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona你这小子，身上一股子机油味，合俺老张的胃口！要来一桶烈酒吗？",
+                    "ja": "うぉぉぉりゃあ！貴様、オイルの匂いが染み付いてやがるな、俺の好みだ！強い酒を一樽いかがか！",
+                    "en": "Waaaagh! You kid, you reek of engine oil—just how I like it! Want a barrel of strong booze?"
+                },
+                "shopOpen": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona俺这儿多的是！",
+                    "ja": "あの鉄屑どもを空まで吹き飛ばすお宝が欲しいのか？俺のところにはたっぷりあるぞ！",
+                    "en": "Looking for toys that can blow those hunks of junk to the sky? I've got plenty right here!"
+                },
+                "questHint": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona",
+                    "ja": "俺の愛槍がまだあの橋の下で苦しんでやがる。早く取ってこい、曹軍の連中のリアクターを突き刺してやるんだ！",
+                    "en": "My precious spear is still suffering under that broken bridge. Get it back for me, and I'll pierce through every reactor those Cao crooks have!"
+                }
+            }
+        },
+        "animationParams": "heavy_berserker_humanoid",
+        "dialogueState": "boisterous_energy",
+        "otherPayload": {
+            "serviceType": "heavy_weapon_mod",
+            "techLevel": 3
+        }
+    }
+}

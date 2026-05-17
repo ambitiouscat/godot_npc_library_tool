@@ -1,0 +1,154 @@
+{
+    "schemaVersion": 1.0,
+    "meta": {
+        "id": "npc_warlord_007",
+        "displayName": "黄忠",
+        "style": "gufeng",
+        "category": "function",
+        "types": [
+            "sniper",
+            "tech_expert"
+        ],
+        "description": "虽年过花甲但拥有顶级改装义肢的狙击手，其百步穿杨的传奇在现代瞄准系统的加持下已进化为“必中逻辑”。",
+        "generator": "manual_template_v1",
+        "createdAt": "2026-04-17T17:00:00Z",
+        "updatedAt": "2026-04-17T17:00:00Z",
+        "tags": [
+            "老当益壮",
+            "八宝麒麟弓",
+            "超视距打击"
+        ]
+    },
+    "assets": {
+        "spritePath": "./huangzhong_elder_sprite.png",
+        "thumbPath": "./huangzhong_elder_thumb.png"
+    },
+    "spritesheet": {
+        "layoutVersion": "yituquan_v1",
+        "frameWidth": 128.0,
+        "frameHeight": 128.0,
+        "columns": 8.0,
+        "rows": 12.0,
+        "margin": 0.0,
+        "spacing": 0.0,
+        "defaultFps": 6.0,
+        "animations": {
+            "idle_down": {
+                "row": 0.0,
+                "from": 0.0,
+                "to": 7.0,
+                "loop": true
+            },
+            "aim_start": {
+                "row": 4.0,
+                "from": 0.0,
+                "to": 3.0,
+                "loop": false
+            },
+            "fire_recoil": {
+                "row": 5.0,
+                "from": 0.0,
+                "to": 7.0,
+                "loop": false
+            }
+        }
+    },
+    "gameplay": {
+        "faction": "蜀汉集团",
+        "role": "long_range_support",
+        "level": 56.0,
+        "stats": {
+            "hp": 3200.0,
+            "attack": 620.0,
+            "defense": 150.0,
+            "moveSpeed": 2.2
+        },
+        "interaction": {
+            "canTalk": true,
+            "canTrade": false,
+            "questGiver": true
+        },
+        "merchant": {
+            "enabled": false,
+            "shopItems": [
+                {
+                    "itemId": "item_custom_001",
+                    "itemName": "“烈弓”三段式光学瞄具",
+                    "itemType": "武器配件",
+                    "spritePath": "",
+                    "price": 6500,
+                    "count": 1,
+                    "stock": 2
+                },
+                {
+                    "itemId": "item_custom_002",
+                    "itemName": "高压电容组",
+                    "itemType": "弹药",
+                    "spritePath": "",
+                    "price": 300,
+                    "count": 10,
+                    "stock": 20
+                }
+            ]
+        },
+        "quest": {
+            "enabled": true,
+            "title": "定军山的瞄准镜",
+            "description": "老汉升在定军山战役中重创了夏侯渊的重装指挥车，但由于对方使用了干扰弹，他最心爱的光学目镜不幸损毁，需要采集高纯度的硅晶体进行修复。",
+            "objective": "前往【定军山辐射坑】，采集3块【原生硅结晶】，并安装在废弃的观测塔顶端进行光學校准。",
+            "rewards": {
+                "gold": 16000.0,
+                "exp": 14000.0,
+                "items": [
+                    {
+                        "itemId": "wpn_long_bow_railgun",
+                        "itemName": "麒麟式小型轨道弩",
+                        "count": 1.0
+                    }
+                ]
+            },
+            "tasks": []
+        }
+    },
+    "ext": {
+        "localization": {
+            "appearance": {
+                "zh": "白发苍苍却精神矍铄，右眼被一枚具有三段变焦功能的机械红眼取代。他穿着带有老式勋章的防弹背心，双臂则是粗壮的电磁液压义体，为了稳定巨大的弓形能量发射器。他说话声音低沉且稳定，那是数十年呼吸控制训练的结果。",
+                "ja": "白髪まじりだが非常に意気軒昂で、右目は三段階ズーム機能を持つ赤い機械義眼に置き換わっている。古い勲章が付けられた防弾ベストを纏い、両腕は巨大な弓型エネルギーランチャーを安定させるための電磁油圧義手になっている。その声は低く安定しており、数十年の呼吸訓練の賜物である。",
+                "en": "Grey-haired yet spirited, his right eye has been replaced by a tri-focal mechanical red eye. He wears a ballistic vest adorned with old-fashioned medals, and his arms are heavy electromagnetic hydraulic prosthetics designed to stabilize a massive bow-shaped energy launcher. His voice is low and steady, a result of decades of breath-control training."
+            },
+            "background": {
+                "zh": "曾是旧荆州特种部队的首席教官，因其精准的狙击技术被称为“活着的弹道计算机”。他起初并不信任玄德的“仁义”能对抗曹氏的算法霸权，但在亲眼看到玄德为难民挡下电磁炮弹后，毅然加入了蜀汉。他经常告诫年轻人：软件会过时，但扣动扳机的手感永远是核心。",
+                "ja": "かつての旧荊州特殊部隊のチーフ教官。「生ける弾道計算機」と称されるほどの狙撃技術を持つ。当初は玄徳の「仁義」が曹氏のアルゴリズム覇権に対抗できるとは信じていなかったが、玄徳が難民を守る姿を見て加入を決意した。若者には常に「ソフトウェアは廃れるが、引き金を引く感覚こそが核心だ」と説いている。",
+                "en": "Once the chief instructor for the old Jingzhou Special Forces, known as the 'Living Ballistic Computer.' He initially doubted if Xuande's 'Benevolence' could stand against Cao's algorithmic hegemony, but joined after witnessing Xuande protect refugees. He often tells younger soldiers: 'Software goes obsolete, but the feel of the trigger is eternal.'"
+            },
+            "dialogues": {
+                "greeting": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona孩子，你能在两公里外击中一枚飘动的代码芯片吗？",
+                    "ja": "老いぼれの義眼もまだ退役には早すぎる。小僧、二キロ先で舞うコードチップを撃ち抜けるか？",
+                    "en": "This prosthetic eye isn't ready for retirement yet. Lad, can you hit a drifting code-chip from two kilometers away?"
+                },
+                "shopOpen": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona看看这些老头子的珍藏，它们比AI的自动瞄准更可靠。",
+                    "ja": "スナイパーの命はスコープの中に。ワシのコレクションを見ていけ。AIの自動照準よりはるかに信頼できるぞ。",
+                    "en": "A sniper's life is in his scope. Look at these old-timer's treasures—they're more reliable than any AI auto-aim."
+                },
+                "questHint": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona帮我修好那个目镜，我会让你见识到什么叫“坠日之箭”。",
+                    "ja": "定軍山の高さは絶好の狙撃ポイントだ。スコープの修理を手伝え。本当の「落日の矢」というものを見せてやろう。",
+                    "en": "Mount Dingjun's altitude provides the ultimate sniping position. Help me fix that eyepiece, and I'll show you what a 'Sun-Falling Arrow' really looks like."
+                }
+            }
+        },
+        "animationParams": "steady_sniper_elderly",
+        "dialogueState": "experienced_calm",
+        "otherPayload": {
+            "serviceType": "precision_tuning",
+            "techLevel": 4.0
+        },
+        "shopSystem": {
+            "enabled": false,
+            "presetId": "npc_library_tool_default_shop_v1"
+        }
+    }
+}

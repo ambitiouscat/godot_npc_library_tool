@@ -1,0 +1,156 @@
+{
+    "schemaVersion": 1,
+    "meta": {
+        "id": "npc_warlord_006",
+        "displayName": "马超",
+        "style": "gufeng",
+        "category": "function",
+        "types": [
+            "cavalry_commander",
+            "combat_expert"
+        ],
+        "description": "来自西凉辐射区的机械铁骑首领，其装甲散发着如狮子般威严的白光，复仇的火焰驱动着他的反应堆。",
+        "generator": "manual_template_v1",
+        "createdAt": "2026-04-17T16:45:00Z",
+        "updatedAt": "2026-04-17T16:45:00Z",
+        "tags": [
+            "西凉铁骑",
+            "复仇之矛",
+            "神威天将军"
+        ]
+    },
+    "assets": {
+        "spritePath": "./machao_lion_sprite.png",
+        "thumbPath": "./machao_lion_thumb.png"
+    },
+    "spritesheet": {
+        "layoutVersion": "yituquan_v1",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "columns": 8,
+        "rows": 12,
+        "margin": 0,
+        "spacing": 0,
+        "defaultFps": 10,
+        "animations": {
+            "idle_down": {
+                "row": 0,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            },
+            "walk_down": {
+                "row": 1,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            },
+            "dash_lance": {
+                "row": 4,
+                "from": 0,
+                "to": 8,
+                "loop": false
+            },
+            "roar_intimidate": {
+                "row": 5,
+                "from": 0,
+                "to": 7,
+                "loop": false
+            }
+        }
+    },
+    "gameplay": {
+        "faction": "蜀汉集团",
+        "role": "heavy_cavalry_vanguard",
+        "level": 57,
+        "stats": {
+            "hp": 7500,
+            "attack": 420,
+            "defense": 310,
+            "moveSpeed": 4.8
+        },
+        "interaction": {
+            "canTalk": true,
+            "canTrade": true,
+            "questGiver": true
+        },
+        "merchant": {
+            "enabled": true,
+            "shopItems": [
+                {
+                    "itemId": "mod_radiation_shield",
+                    "itemName": "西凉产：抗辐射涂层",
+                    "itemType": "护甲增强",
+                    "price": 4200,
+                    "count": 1,
+                    "spritePath": "",
+                    "stock": 3
+                },
+                {
+                    "itemId": "itm_adrenaline_shot",
+                    "itemName": "“狮吼”肾上腺素针剂",
+                    "itemType": "消耗品",
+                    "price": 600,
+                    "count": 1,
+                    "spritePath": "",
+                    "stock": 8
+                }
+            ]
+        },
+        "quest": {
+            "enabled": true,
+            "title": "潼关的电子余烬",
+            "description": "马超在潼关突围战中丢失了一枚记录了曹氏重工非法实验证据的数据芯片。他誓要让那些毁灭他家族的算法付出代价。",
+            "objective": "前往【潼关数据废墟】，在强烈的电磁干扰下下载【复仇者日志】，并击退曹氏暗杀小组。",
+            "rewards": {
+                "gold": 22000,
+                "exp": 18000,
+                "items": [
+                    {
+                        "itemId": "wpn_silver_lion_lance",
+                        "itemName": "白金狮头枪·原型",
+                        "count": 1
+                    }
+                ]
+            },
+            "tasks": []
+        }
+    },
+    "ext": {
+        "localization": {
+            "appearance": {
+                "zh": "身着一套华丽而夸张的白金配色动力甲，头盔被设计成咆哮的狮子造型，头盔后飘荡着一束如同马鬃的白色纳米纤维。他手持一柄长达三米的复合动力枪，枪尖在高速旋转时会产生真空激波，即使在静止状态下，他的盔甲缝隙中也会不断溢出亮白色的高压蒸汽。",
+                "ja": "豪華で誇張されたプラチナカラーのパワーアーマーを身に纏い、ヘルメットは咆哮する獅子の形をしている。後部には馬のたてがみのような白いナノファイバーがなびいている。三メートルの複合動力槍を持ち、穂先が高速回転すると真空の衝撃波を発生させる。静止していても、装甲の隙間から白い高圧蒸気が溢れ出している。",
+                "en": "Clad in ornate, exaggerated platinum-and-white power armor, with a helmet shaped like a roaring lion. A mane of white nano-fiber streams from the back of his helm. He wields a three-meter composite power lance that creates vacuum shockwaves when spinning; even at rest, brilliant white high-pressure steam leaks from the seams of his armor."
+            },
+            "background": {
+                "zh": "出身于西凉边境的军事世家，曾是那里的最高执法官。在曹氏重工发动的夺权政变中，他的家族系统被病毒黑入导致防线崩溃。带着对旧体制的仇恨，他率领残余的铁骑部队加入了玄德。他的战斗风格狂野且不顾后果，被敌军称为“神威天将军”，在士兵眼中他是无可争议的突破之王。",
+                "ja": "西涼辺境の軍事名門の出身で、かつてはその地の最高法務官であった。曹氏重工のクーデターにより家族のシステムがウイルスに侵され防衛線が崩壊。旧体制への恨みを抱き、残った鉄騎部隊を率いて玄徳に加わった。その戦い方は狂暴で、敵軍からは「神威天将軍」と恐れられている。",
+                "en": "Born into a military family on the Liang Province frontier, he was once its highest law officer. His family's systems were compromised by a virus during a coup by Cao Heavy Industries, leading to their downfall. Driven by hatred for the old regime, he joined Xuande with his remaining iron cavalry. His wild, reckless combat style earned him the title 'God-like Heavenly General' among his enemies."
+            },
+            "dialogues": {
+                "greeting": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona俺的枪锋已经等不及要穿透他们的中央处理器了！",
+                    "ja": "曹賊はいずこだ？俺の槍が奴らのCPUを貫きたくてうずうずしてやがる！",
+                    "en": "Where is the villain Cao? My lance is itching to pierce through their central processors!"
+                },
+                "shopOpen": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona如果你想在辐射尘里跑得比死神还快，就来看看这些。",
+                    "ja": "これは西涼の荒野で生き残るための道具だ。死神より速く駆け抜けたいなら、これらを見ていけ。",
+                    "en": "This is survival gear from the Liang wastelands. If you want to outrun death in the radioactive dust, take a look at these."
+                },
+                "questHint": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona帮我取回那些证据，我将带你见识真正的“西凉闪击”。",
+                    "ja": "血の債務はコードで購わせねばならぬ。証拠を取り戻すのを手伝え。本物の「西涼電撃戦」を見せてやる。",
+                    "en": "The debt of blood must be repaid in code. Help me recover the evidence, and I will show you a true 'Liang Blitzkrieg'."
+                }
+            }
+        },
+        "animationParams": "high_mobility_heavy_humanoid",
+        "dialogueState": "vengeful_fury",
+        "otherPayload": {
+            "serviceType": "mount_customization",
+            "techLevel": 4
+        }
+    }
+}

@@ -1,0 +1,216 @@
+{
+    "schemaVersion": 1,
+    "meta": {
+        "id": "npc_meituan",
+        "displayName": "外卖小哥",
+        "style": "modern",
+        "category": "merchant",
+        "types": [
+            "delivery",
+            "merchant"
+        ],
+        "description": "穿梭在都市街道上的外卖骑手，风雨无阻地把热乎的餐食准时送到顾客手中，对城里的每条小巷都了如指掌。",
+        "generator": "senior_writer_v2",
+        "createdAt": "2026-04-16T00:00:00Z",
+        "updatedAt": "2026-04-16T00:00:00Z",
+        "tags": [
+            "外卖",
+            "骑手",
+            "配送",
+            "modern",
+            "电动车"
+        ]
+    },
+    "assets": {
+        "spritePath": "./sprite.png",
+        "thumbPath": "./thumb.png"
+    },
+    "spritesheet": {
+        "layoutVersion": "yituquan_v1",
+        "frameWidth": 21,
+        "frameHeight": 42,
+        "columns": 12,
+        "rows": 6,
+        "margin": 0,
+        "spacing": 0,
+        "defaultFps": 8,
+        "animations": {
+            "idle_down": {
+                "row": 2,
+                "from": 0,
+                "to": 5,
+                "loop": true
+            },
+            "walk_down": {
+                "row": 3,
+                "from": 0,
+                "to": 5,
+                "loop": true
+            },
+            "idle_left": {
+                "row": 2,
+                "from": 6,
+                "to": 11,
+                "loop": true
+            },
+            "walk_left": {
+                "row": 3,
+                "from": 6,
+                "to": 11,
+                "loop": true
+            },
+            "idle_right": {
+                "row": 2,
+                "from": 6,
+                "to": 11,
+                "loop": true
+            },
+            "walk_right": {
+                "row": 3,
+                "from": 6,
+                "to": 11,
+                "loop": true
+            },
+            "idle_up": {
+                "row": 1,
+                "from": 0,
+                "to": 5,
+                "loop": true
+            },
+            "walk_up": {
+                "row": 1,
+                "from": 6,
+                "to": 11,
+                "loop": true
+            },
+            "run_down": {
+                "row": 4,
+                "from": 0,
+                "to": 5,
+                "loop": true
+            },
+            "run_left": {
+                "row": 4,
+                "from": 6,
+                "to": 11,
+                "loop": true
+            },
+            "run_up": {
+                "row": 5,
+                "from": 0,
+                "to": 5,
+                "loop": true
+            }
+        }
+    },
+    "gameplay": {
+        "faction": "都市配送站",
+        "role": "delivery_merchant",
+        "level": 10,
+        "stats": {
+            "hp": 820,
+            "attack": 45,
+            "defense": 60,
+            "moveSpeed": 140
+        },
+        "interaction": {
+            "canTalk": true,
+            "canTrade": true,
+            "questGiver": false
+        },
+        "merchant": {
+            "enabled": true,
+            "shopItems": [
+                {
+                    "itemId": "itm_fastfood_rice",
+                    "itemName": "红烧肉盖饭",
+                    "itemType": "消耗品",
+                    "price": 25,
+                    "count": 1,
+                    "spritePath": "",
+                    "stock": -1,
+                    "description": "肥而不腻的红烧肉配上热腾腾的白米饭，吃完能恢复不少体力。"
+                },
+                {
+                    "itemId": "itm_cola",
+                    "itemName": "冰可乐",
+                    "itemType": "消耗品",
+                    "price": 6,
+                    "count": 1,
+                    "spritePath": "",
+                    "stock": -1,
+                    "description": "冰镇碳酸饮料，一口下去暑气全消。"
+                },
+                {
+                    "itemId": "itm_boba_tea",
+                    "itemName": "珍珠奶茶",
+                    "itemType": "消耗品",
+                    "price": 15,
+                    "count": 1,
+                    "spritePath": "",
+                    "stock": -1,
+                    "description": "香浓奶茶搭配Q弹珍珠，都市打工人的能量补给。"
+                }
+            ]
+        },
+        "quest": {
+            "enabled": false,
+            "questId": "",
+            "title": "",
+            "description": "",
+            "objective": "",
+            "rewards": {
+                "gold": 0,
+                "exp": 0,
+                "items": []
+            },
+            "tasks": []
+        }
+    },
+    "ext": {
+        "librarySortPriority": 0,
+        "cardPreviewAnim": "idle_down",
+        "animationParams": "standard_humanoid_4dir",
+        "dialogueState": "first_meet_unlocked",
+        "localization": {
+            "appearance": {
+                "zh": "他穿着标志性的黄色制服，头戴同色系头盔，电动车后面绑着保温箱。皮肤被晒得黝黑，但笑容爽朗，手里永远攥着两部手机——一部看导航，一部接订单。",
+                "ja": "",
+                "en": ""
+            },
+            "background": {
+                "zh": "三年前从老家来到这座城市，从餐厅帮工转职成了专职骑手。他记得每一栋写字楼的电梯高峰时间，也知道哪条巷子能抄近道。虽然风里来雨里去，但每一句'谢谢'和五星好评都让他觉得这座城市有归属感。",
+                "ja": "",
+                "en": ""
+            },
+            "dialogues": {
+                "greeting": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona祝您用餐愉快！",
+                    "ja": "",
+                    "en": ""
+                },
+                "shopOpen": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona保证热乎的！",
+                    "ja": "",
+                    "en": ""
+                },
+                "questHint": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona",
+                    "ja": "",
+                    "en": ""
+                }
+            }
+        },
+        "spawnCoordinates": {
+            "mapId": "map_urban_street",
+            "x": 640,
+            "y": 512
+        },
+        "shopSystem": {
+            "enabled": true,
+            "presetId": "npc_library_tool_default_shop_v1"
+        },
+        "otherPayload": {},
+        "projectPrivate": {}
+    }
+}

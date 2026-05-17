@@ -1,0 +1,218 @@
+{
+    "schemaVersion": 1.0,
+    "meta": {
+        "id": "npc_traveler_027",
+        "displayName": "调频者·薇诺娜",
+        "style": "wasteland_scifi",
+        "category": "merchant",
+        "types": [
+            "merchant",
+            "quest"
+        ],
+        "description": "废土电台修复师，兼任务「最后的摇篮曲」",
+        "generator": "senior_writer_v2",
+        "createdAt": "2026-04-12T00:00:00Z",
+        "updatedAt": "2026-04-12T00:00:00Z",
+        "tags": [
+            "废土科幻",
+            "electronic",
+            "radio",
+            "quest"
+        ]
+    },
+    "assets": {
+        "spritePath": "./winona_sprite.png",
+        "thumbPath": "./winona_thumb.png"
+    },
+    "spritesheet": {
+        "layoutVersion": "yituquan_v1",
+        "frameWidth": 21.0,
+        "frameHeight": 42.0,
+        "columns": 12.0,
+        "rows": 6.0,
+        "margin": 0.0,
+        "spacing": 0.0,
+        "defaultFps": 8.0,
+        "animations": {
+            "idle_down": {
+                "row": 2.0,
+                "from": 0.0,
+                "to": 5.0,
+                "loop": true
+            },
+            "walk_down": {
+                "row": 3.0,
+                "from": 0.0,
+                "to": 5.0,
+                "loop": true
+            },
+            "idle_left": {
+                "row": 2.0,
+                "from": 6.0,
+                "to": 11.0,
+                "loop": true
+            },
+            "walk_left": {
+                "row": 3.0,
+                "from": 6.0,
+                "to": 11.0,
+                "loop": true
+            },
+            "idle_right": {
+                "row": 2.0,
+                "from": 6.0,
+                "to": 11.0,
+                "loop": true
+            },
+            "walk_right": {
+                "row": 3.0,
+                "from": 6.0,
+                "to": 11.0,
+                "loop": true
+            },
+            "idle_up": {
+                "row": 1.0,
+                "from": 0.0,
+                "to": 5.0,
+                "loop": true
+            },
+            "walk_up": {
+                "row": 1.0,
+                "from": 6.0,
+                "to": 11.0,
+                "loop": true
+            },
+            "run_down": {
+                "row": 4.0,
+                "from": 0.0,
+                "to": 5.0,
+                "loop": true
+            },
+            "run_left": {
+                "row": 4.0,
+                "from": 6.0,
+                "to": 11.0,
+                "loop": true
+            },
+            "run_up": {
+                "row": 5.0,
+                "from": 0.0,
+                "to": 5.0,
+                "loop": true
+            }
+        }
+    },
+    "gameplay": {
+        "faction": "自由之声电台",
+        "role": "support_merchant",
+        "level": 12.0,
+        "stats": {
+            "hp": 420.0,
+            "attack": 20.0,
+            "defense": 55.0,
+            "moveSpeed": 95.0
+        },
+        "interaction": {
+            "canTalk": true,
+            "canTrade": false,
+            "questGiver": true
+        },
+        "merchant": {
+            "enabled": false,
+            "shopItems": [
+                {
+                    "itemId": "item_custom_001",
+                    "itemName": "磨损的爵士乐唱片",
+                    "itemType": "消耗品",
+                    "spritePath": "",
+                    "price": 800,
+                    "count": 1,
+                    "stock": 1
+                },
+                {
+                    "itemId": "item_custom_002",
+                    "itemName": "老式电子管",
+                    "itemType": "材料",
+                    "spritePath": "",
+                    "price": 120,
+                    "count": 1,
+                    "stock": 5
+                },
+                {
+                    "itemId": "item_custom_003",
+                    "itemName": "简易信号放大器",
+                    "itemType": "工具",
+                    "spritePath": "",
+                    "price": 450,
+                    "count": 1,
+                    "stock": -1
+                }
+            ]
+        },
+        "quest": {
+            "enabled": true,
+            "questId": "qst_side_054",
+            "title": "最后的摇篮曲",
+            "description": "薇诺娜截获了一段来自旧时代地下避难所的微弱求救信号，那似乎是一首不断循环的摇篮曲。她需要你去发射塔顶端部署增程设备。",
+            "objective": "前往【寂静岭发射场】，在塔顶安装信号接收器，并收集原始音频信号。",
+            "rewards": {
+                "gold": 2500.0,
+                "exp": 2000.0,
+                "items": [
+                    {
+                        "itemId": "acc_radio_pendant",
+                        "itemName": "薇诺娜的调频吊坠",
+                        "count": 1.0
+                    }
+                ]
+            },
+            "tasks": []
+        }
+    },
+    "ext": {
+        "librarySortPriority": 5.0,
+        "cardPreviewAnim": "idle_down",
+        "animationParams": "standard_humanoid_4dir",
+        "dialogueState": "first_meet_unlocked",
+        "localization": {
+            "appearance": {
+                "zh": "一位身形消瘦的年轻女性，双眼被一副厚重的改装矩阵护目镜遮盖。她背着一个巨大的、由旧时代收音机和天线拼凑而成的背囊，每走一步都会发出金属碰撞的脆响。她戴着露指手套，手指上缠绕着细细的铜线，头发里夹杂着五颜六色的电线作为发带。",
+                "ja": "痩せ型の若い女性。目は改造された重厚なマトリックスゴーグルで覆われている。彼女は古いラジオやアンテナを継ぎ接ぎした巨大なバックパックを背負っており、歩くたびに金属がぶつかり合う音がする。指抜きのグローブをはめ、指には細い銅線が巻き付いており、髪には色とりどりの電線がヘアバンド代わりに混じっている。",
+                "en": "A slender young woman with her eyes obscured by a pair of heavy, modified matrix goggles. She carries a massive rucksack cobbled together from vintage radios and antennas, which clanks with every step. She wears fingerless gloves with thin copper wires wrapped around her fingers, and colorful electrical wires are woven into her hair as ties."
+            },
+            "background": {
+                "zh": "薇诺娜天生对电磁波极其敏感，她声称自己能“听见”金属的哀鸣。在大多数人忙于争夺水源和罐头时，她却流浪于废墟之间收集那些被视为废铁的通讯设备。她建立了一个小型低功率广播站，每天晚上定时播放她修复的旧时代音乐。对废土客来说，她的频道是混沌世界里唯一的安宁。然而，她一直在寻找一段特定的、被加密的频率——那是她童年记忆中，父亲失踪前留下的最后坐标信号。",
+                "ja": "",
+                "en": ""
+            },
+            "dialogues": {
+                "greeting": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona",
+                    "ja": "シッ……静かに。風の中を流れる電流の音が聞こえる？",
+                    "en": "Shh... quiet now. Can you hear the static dancing in the wind?"
+                },
+                "shopOpen": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona",
+                    "ja": "これらのパーツには旧世界の魂が宿っているわ。どのメロディを持ち帰る？",
+                    "en": "There are souls of the Old World hidden in these parts. Which melody do you want to take with you?"
+                },
+                "questHint": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona",
+                    "ja": "あの信号がますます弱くなっている……まるで死にゆく夢のように。",
+                    "en": "That signal is fading... like a dream that's slowly dying."
+                }
+            }
+        },
+        "spawnCoordinates": {
+            "mapId": "map_radio_hill",
+            "x": 456.0,
+            "y": 1290.0
+        },
+        "shopSystem": {
+            "enabled": false,
+            "presetId": "npc_library_tool_default_shop_v1"
+        },
+        "otherPayload": {},
+        "projectPrivate": {}
+    }
+}

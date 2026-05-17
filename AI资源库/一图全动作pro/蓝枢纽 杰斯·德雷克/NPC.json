@@ -1,0 +1,407 @@
+{
+  "schemaVersion": 1.0,
+  "meta": {
+    "id": "npc_combat_015",
+    "displayName": "蓝枢纽 杰斯·德雷克",
+    "style": "wasteland_scifi",
+    "category": "combat",
+    "types": [
+      "combat",
+      "engineer"
+    ],
+    "description": "A focused wasteland engineer in cobalt-blue dominant gear, optimized for fast field response.",
+    "generator": "BIMelona",
+    "createdAt": "2026-04-30T06:49:21Z",
+    "updatedAt": "2026-04-30T06:49:21Z",
+    "tags": [
+      "engineer",
+      "UmberSignal21",
+      "orange",
+      "aggressive"
+    ]
+  },
+  "assets": {
+    "spritePath": "sprite.png",
+    "thumbPath": "thumb.png"
+  },
+  "spritesheet": {
+    "layoutVersion": "yituquan_pro_v1",
+    "sliceMode": "limited_block_regions",
+    "textureWidth": 273.0,
+    "textureHeight": 252.0,
+    "frameWidth": 0.0,
+    "frameHeight": 0.0,
+    "columns": 0.0,
+    "rows": 0.0,
+    "margin": 0.0,
+    "spacing": 0.0,
+    "defaultFps": 5.0,
+    "animations": {
+      "idleanimate": {
+        "loop": true,
+        "fps": 5,
+        "frames": [
+          {
+            "x": 21,
+            "y": 126,
+            "w": 21,
+            "h": 42
+          },
+          {
+            "x": 21,
+            "y": 126,
+            "w": 21,
+            "h": 42
+          },
+          {
+            "x": 42,
+            "y": 126,
+            "w": 21,
+            "h": 42
+          },
+          {
+            "x": 63,
+            "y": 126,
+            "w": 21,
+            "h": 42
+          },
+          {
+            "x": 63,
+            "y": 126,
+            "w": 21,
+            "h": 42
+          },
+          {
+            "x": 21,
+            "y": 126,
+            "w": 21,
+            "h": 42
+          }
+        ]
+      },
+      "walkdown": {
+        "loop": true,
+        "fps": 5,
+        "frames": [
+          {
+            "x": 126,
+            "y": 0,
+            "w": 21,
+            "h": 42
+          },
+          {
+            "x": 147,
+            "y": 0,
+            "w": 21,
+            "h": 42
+          },
+          {
+            "x": 168,
+            "y": 0,
+            "w": 21,
+            "h": 42
+          },
+          {
+            "x": 189,
+            "y": 0,
+            "w": 21,
+            "h": 42
+          },
+          {
+            "x": 210,
+            "y": 0,
+            "w": 21,
+            "h": 42
+          },
+          {
+            "x": 231,
+            "y": 0,
+            "w": 21,
+            "h": 42
+          }
+        ]
+      },
+      "walkleft": {
+        "loop": true,
+        "fps": 5,
+        "frames": [
+          {
+            "x": 0,
+            "y": 84,
+            "w": 21,
+            "h": 42
+          },
+          {
+            "x": 21,
+            "y": 84,
+            "w": 21,
+            "h": 42
+          },
+          {
+            "x": 42,
+            "y": 84,
+            "w": 21,
+            "h": 42
+          },
+          {
+            "x": 63,
+            "y": 84,
+            "w": 21,
+            "h": 42
+          },
+          {
+            "x": 84,
+            "y": 84,
+            "w": 21,
+            "h": 42
+          },
+          {
+            "x": 105,
+            "y": 84,
+            "w": 21,
+            "h": 42
+          }
+        ]
+      },
+      "rundown": {
+        "loop": true,
+        "fps": 5,
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 21,
+            "h": 42
+          },
+          {
+            "x": 21,
+            "y": 0,
+            "w": 21,
+            "h": 42
+          },
+          {
+            "x": 42,
+            "y": 0,
+            "w": 21,
+            "h": 42
+          },
+          {
+            "x": 63,
+            "y": 0,
+            "w": 21,
+            "h": 42
+          },
+          {
+            "x": 84,
+            "y": 0,
+            "w": 21,
+            "h": 42
+          },
+          {
+            "x": 105,
+            "y": 0,
+            "w": 21,
+            "h": 42
+          }
+        ]
+      },
+      "runleft": {
+        "loop": true,
+        "fps": 5,
+        "frames": [
+          {
+            "x": 0,
+            "y": 168,
+            "w": 28,
+            "h": 42
+          },
+          {
+            "x": 28,
+            "y": 168,
+            "w": 28,
+            "h": 42
+          },
+          {
+            "x": 56,
+            "y": 168,
+            "w": 28,
+            "h": 42
+          },
+          {
+            "x": 84,
+            "y": 168,
+            "w": 28,
+            "h": 42
+          },
+          {
+            "x": 112,
+            "y": 168,
+            "w": 28,
+            "h": 42
+          },
+          {
+            "x": 140,
+            "y": 168,
+            "w": 28,
+            "h": 42
+          }
+        ]
+      },
+      "attact": {
+        "loop": true,
+        "fps": 5,
+        "frames": [
+          {
+            "x": 56,
+            "y": 210,
+            "w": 41,
+            "h": 42
+          },
+          {
+            "x": 97,
+            "y": 210,
+            "w": 51,
+            "h": 42
+          },
+          {
+            "x": 148,
+            "y": 210,
+            "w": 51,
+            "h": 42
+          },
+          {
+            "x": 199,
+            "y": 210,
+            "w": 51,
+            "h": 42
+          },
+          {
+            "x": 199,
+            "y": 210,
+            "w": 51,
+            "h": 42
+          },
+          {
+            "x": 199,
+            "y": 210,
+            "w": 51,
+            "h": 42
+          }
+        ]
+      },
+      "sit": {
+        "loop": true,
+        "fps": 5,
+        "frames": [
+          {
+            "x": 147,
+            "y": 84,
+            "w": 21,
+            "h": 42
+          }
+        ]
+      }
+    }
+  },
+  "gameplay": {
+    "faction": "Dust Foundry Guild",
+    "role": "support",
+    "level": 22.0,
+    "stats": {
+      "hp": 2460.0,
+      "attack": 174.0,
+      "defense": 94.0,
+      "moveSpeed": 3.2
+    },
+    "interaction": {
+      "canTalk": true,
+      "canTrade": true,
+      "questGiver": true
+    },
+    "merchant": {
+      "enabled": true,
+      "shopItems": [
+        {
+          "itemId": "gear_engineer_015",
+          "itemName": "Engineer Field Kit",
+          "itemType": "consumable",
+          "price": 1310.0,
+          "count": 1.0,
+          "spritePath": "",
+          "stock": 12.0
+        },
+        {
+          "itemId": "ammo_pack_015",
+          "itemName": "Universal Ammo Pack",
+          "itemType": "consumable",
+          "price": 160.0,
+          "count": 20.0,
+          "spritePath": "",
+          "stock": 99.0
+        }
+      ]
+    },
+    "quest": {
+      "enabled": true,
+      "title": "Route Sweep Contract 015",
+      "description": "Support Amber Engineer Tarin Drake in recovering a lost sensor unit and clearing hostiles near the outer relay line.",
+      "objective": "Reach the outer relay, secure the site, and return with the damaged sensor core.",
+      "rewards": {
+        "gold": 6820.0,
+        "exp": 4340.0,
+        "items": [
+          {
+            "itemId": "token_engineer_015",
+            "itemName": "Engineer Clearance Token",
+            "count": 1.0
+          }
+        ]
+      },
+      "tasks": []
+    }
+  },
+  "ext": {
+    "localization": {
+      "appearance": {
+        "zh": "这名技师使用钴蓝主调装备，行动节奏偏精准，擅长短接触决策。",
+        "ja": "この技術員はコバルト系装備を主軸にし、動きは精密型。短時間で判断を下す。",
+        "en": "This engineer uses cobalt-blue dominant equipment with a focused cadence and strong short-contact decision making."
+      },
+      "background": {
+        "zh": "长期活跃在废土补给线的技师，负责护送、巡线与威胁清除，对低能见作战非常熟悉。",
+        "ja": "荒野補給線で長く活動してきた技術員。護衛、巡回、脅威排除を担い、低視界戦闘に慣れている。",
+        "en": "A veteran engineer from wasteland supply corridors, experienced in escort duty, route patrol, and low-visibility threat elimination."
+      },
+      "dialogues": {
+        "greeting": {
+          "zh": "按信号推进，不要乱位。",
+          "ja": "高所を先に処理してから進む。",
+          "en": "Give me intel and I will map the route.",
+          "action": "idleanimate",
+          "actionDuration": 0.5
+        },
+        "shopOpen": {
+          "zh": "零件按用途分区，拿对型号。",
+          "ja": "部品は用途別に整理した。型番を確認して持っていけ。",
+          "en": "Parts are sorted by function, verify model before pickup.",
+          "action": "idleanimate",
+          "actionDuration": 0.5
+        },
+        "questHint": {
+          "zh": "先定撤离点，任务会更稳。",
+          "ja": "撤退点を先に決めると作戦が安定する。",
+          "en": "Set extraction first and the mission stays stable.",
+          "action": "idleanimate",
+          "actionDuration": 0.5
+        }
+      }
+    },
+    "animationParams": "standard_humanoid_4dir_combat",
+    "dialogueState": "cautious_intro",
+    "otherPayload": {
+      "combatType": "long_range",
+      "aggressionLevel": 2.0,
+      "sourceImage": "1777477946277_workflow.png"
+    }
+  }
+}

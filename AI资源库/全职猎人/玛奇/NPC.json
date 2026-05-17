@@ -1,0 +1,158 @@
+{
+    "schemaVersion": 1,
+    "meta": {
+        "id": "npc_phantom_006",
+        "displayName": "玛奇 (Machi)",
+        "style": "wasteland_scifi",
+        "category": "function",
+        "types": [
+            "function",
+            "merchant"
+        ],
+        "description": "幻影旅团的成员，冷静至极的缝合师，能用纤细的念线操纵生死。",
+        "generator": "manual_template_v1",
+        "createdAt": "2026-04-28T10:00:00Z",
+        "updatedAt": "2026-04-28T10:00:00Z",
+        "tags": [
+            "幻影旅团",
+            "外科医生",
+            "念能力者",
+            "冷美人"
+        ]
+    },
+    "assets": {
+        "spritePath": "./machi_phantom_sprite.png",
+        "thumbPath": "./machi_phantom_thumb.png"
+    },
+    "spritesheet": {
+        "layoutVersion": "yituquan_v1",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "columns": 8,
+        "rows": 12,
+        "margin": 0,
+        "spacing": 0,
+        "defaultFps": 10,
+        "animations": {
+            "idle_down": {
+                "row": 0,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            },
+            "stitching": {
+                "row": 1,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            },
+            "attack_thread": {
+                "row": 2,
+                "from": 0,
+                "to": 7,
+                "loop": false
+            },
+            "walk_down": {
+                "row": 3,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            }
+        }
+    },
+    "gameplay": {
+        "faction": "幻影旅团",
+        "role": "combat_medic",
+        "level": 45,
+        "stats": {
+            "hp": 4500,
+            "attack": 280,
+            "defense": 180,
+            "moveSpeed": 4.5
+        },
+        "interaction": {
+            "canTalk": true,
+            "canTrade": true,
+            "questGiver": true
+        },
+        "merchant": {
+            "enabled": true,
+            "shopItems": [
+                {
+                    "itemId": "itm_nen_thread_spool",
+                    "itemName": "极细念线圈",
+                    "itemType": "素材",
+                    "price": 12000,
+                    "count": 5,
+                    "spritePath": "",
+                    "stock": 5
+                },
+                {
+                    "itemId": "itm_instant_suture_kit",
+                    "itemName": "玛奇的特制缝合包",
+                    "itemType": "消耗品",
+                    "price": 2500,
+                    "count": 1,
+                    "spritePath": "",
+                    "stock": 3
+                }
+            ]
+        },
+        "quest": {
+            "enabled": true,
+            "title": "断裂的羁绊",
+            "description": "旅团的一名成员在流星街遭遇了高频振动刃的切割，玛奇需要一种极为罕见的“记忆合金丝”来完成肢体再接手术。",
+            "objective": "深入【旧时代研究所】，击败安保机器人并回收【超强度记忆合金核心】。",
+            "rewards": {
+                "gold": 25000,
+                "exp": 15000,
+                "items": [
+                    {
+                        "itemId": "acc_machi_needle",
+                        "itemName": "隐形缝合针",
+                        "count": 1,
+                        "description": "极难被发现的投掷武器，附带出血效果。"
+                    }
+                ]
+            },
+            "tasks": []
+        }
+    },
+    "ext": {
+        "localization": {
+            "appearance": {
+                "zh": "一名留着粉紫色长马尾的冰冷少女。她穿着改良的传统和服风格作战服，腰间缠绕着看似普通实则坚韧无比的丝线。她的眼神锐利如刀，仿佛一眼就能看穿人体最脆弱的结构。即使在最血腥的战场上，她的衣服上也从不沾染半点灰尘。",
+                "ja": "ピンクパープルのポニーテールが特徴的な冷徹な少女。改造された和服風の戦闘服を纏い、腰には強靭な糸を巻き付けている。その鋭い眼光は、人間の最も脆弱な構造を見抜くかのようだ。",
+                "en": "A cold young woman with long pinkish-purple hair tied in a ponytail. She wears modified traditional Japanese-style combat gear, with incredibly tough threads wound around her waist. Her sharp gaze seems capable of dissecting the human body's weakest points at a glance."
+            },
+            "background": {
+                "zh": "出身于法外之地“流星街”，幻影旅团的元老成员之一。她不仅是团内的紧急医师，更是危险的追踪者。她对金钱有着异常的执着（作为手术费），但对旅团和团长有着绝对的忠诚。她的第六感极强，从未出错。",
+                "ja": "無法地帯「流星街」出身。幻影旅団の初期メンバーであり、団内の医師。金銭には非常にシビアだが、旅団と団長への忠誠心は揺るぎない。彼女の直感は極めて鋭く、外れたことがない。",
+                "en": "Hailing from the lawless 'Meteor City,' she is a founding member of the Phantom Troupe. Serving as the group's emergency medic and a lethal tracker, she is strictly business when it comes to her fees, but fiercely loyal to the Troupe. Her intuition is legendary."
+            },
+            "dialogues": {
+                "greeting": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona先付钱，概不赊账。",
+                    "ja": "傷を縫ってほしいのかい？なら先に金を払いな。ツケは無しだ。",
+                    "en": "Need some stitches? Pay up front. No credit."
+                },
+                "shopOpen": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona",
+                    "ja": "この糸はあんたの命を救うことも、首を飛ばすこともできる。使い道次第だね。",
+                    "en": "These threads can save your life or snap your neck. Depends on how you use them."
+                },
+                "questHint": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona别让我等太久，我的线已经不耐烦了。",
+                    "ja": "あたしの勘が言ってるよ、そこにお宝があるってね。急ぎな、糸がうずいてるんだ。",
+                    "en": "My intuition tells me the core is exactly where you're headed. Don't take too long; my needles are getting restless."
+                }
+            }
+        },
+        "animationParams": "agile_female_specialist",
+        "dialogueState": "stoic_business",
+        "otherPayload": {
+            "specialMechanic": "nen_stitches_healing",
+            "threatLevel": "A"
+        }
+    }
+}

@@ -1,0 +1,168 @@
+{
+    "schemaVersion": 1,
+    "meta": {
+        "id": "npc_civilian_088",
+        "displayName": "陈奶奶",
+        "style": "gufeng",
+        "category": "function",
+        "types": [
+            "function",
+            "merchant"
+        ],
+        "description": "在漫天黄沙中守着一抹翠绿的老妇人，她的蔬菜比黄金还珍贵。",
+        "generator": "manual_template_v1",
+        "createdAt": "2026-04-23T10:50:00Z",
+        "updatedAt": "2026-04-23T10:50:00Z",
+        "tags": [
+            "平民",
+            "园艺家",
+            "生存者"
+        ]
+    },
+    "assets": {
+        "spritePath": "./granny_chen_sprite.png",
+        "thumbPath": "./granny_chen_thumb.png"
+    },
+    "spritesheet": {
+        "layoutVersion": "yituquan_v1",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "columns": 8,
+        "rows": 12,
+        "margin": 0,
+        "spacing": 0,
+        "defaultFps": 6,
+        "animations": {
+            "idle_down": {
+                "row": 0,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            },
+            "walk_down": {
+                "row": 1,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            },
+            "idle_left": {
+                "row": 2,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            },
+            "walk_left": {
+                "row": 3,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            },
+            "idle_up": {
+                "row": 6,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            },
+            "walk_up": {
+                "row": 7,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            }
+        }
+    },
+    "gameplay": {
+        "faction": "无所属",
+        "role": "gardener",
+        "level": 5,
+        "stats": {
+            "hp": 300,
+            "attack": 5,
+            "defense": 10,
+            "moveSpeed": 0.8
+        },
+        "interaction": {
+            "canTalk": true,
+            "canTrade": true,
+            "questGiver": true
+        },
+        "merchant": {
+            "enabled": true,
+            "shopItems": [
+                {
+                    "itemId": "food_cabbage_fresh",
+                    "itemName": "沾着露水的卷心菜",
+                    "itemType": "消耗品",
+                    "price": 1200,
+                    "count": 1,
+                    "spritePath": "",
+                    "stock": 3
+                },
+                {
+                    "itemId": "seed_unknown_01",
+                    "itemName": "干瘪的种子包",
+                    "itemType": "材料",
+                    "price": 200,
+                    "count": 1,
+                    "spritePath": "",
+                    "stock": 5
+                }
+            ]
+        },
+        "quest": {
+            "enabled": true,
+            "title": "最后的水源",
+            "description": "陈奶奶的自动灌溉系统由于过滤器堵塞停止了工作，如果再不修好，她那一小垄珍贵的青菜就要枯死了。",
+            "objective": "前往【干涸河床】，收集3块【洁净滤芯】，并击退在那附近筑巢的沙鼠。",
+            "rewards": {
+                "gold": 200,
+                "exp": 1500,
+                "items": [
+                    {
+                        "itemId": "food_tomato_special",
+                        "itemName": "奶奶珍藏的红番茄",
+                        "count": 2
+                    }
+                ]
+            },
+            "tasks": []
+        }
+    },
+    "ext": {
+        "localization": {
+            "appearance": {
+                "zh": "一位慈祥但消瘦的老妇人，穿着洗得发白的旧时代围裙。她总是佝偻着腰，仔细地用一把破旧的喷壶浇灌着泡沫箱里的绿植。她的眼神很浑浊，但看向那些植物时却充满了温柔。",
+                "ja": "色あせたエプロンを身にまとった、慈愛に満ちた痩身の老婦人。腰を曲げ、使い古されたじょうろで発泡スチロールの箱に植えられた野菜に水をやっている。",
+                "en": "A kind but frail elderly woman wearing a faded apron from the old world. She is often seen hunched over, carefully watering greenery in foam boxes with a battered watering can."
+            },
+            "background": {
+                "zh": "没人知道陈奶奶在灾变前是做什么的，有人说她是生物学家，也有人说她只是个普通的农妇。在充满辐射和废铁的世界里，她奇迹般地守护着一小片净土。她不关心势力争夺，只关心明天的太阳是否太毒，会晒伤她的菜苗。",
+                "ja": "災厄の前に彼女が何をしていたのか知る者はいない。ただ、放射能と鉄屑にまみれたこの世界で、彼女は奇跡的に小さな緑を守り続けている。",
+                "en": "No one knows what Grandma Chen did before the cataclysm. In a world of radiation and scrap metal, she miraculously tends to a tiny sanctuary of life."
+            },
+            "dialogues": {
+                "greeting": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona瞧你这一身灰，要来片菜叶润润嘴吗？",
+                    "ja": "おやおや、ゆっくり歩きなさい……苗を踏まないようにね。砂埃まみれじゃないか、水分補給に葉っぱでもどうだい？",
+                    "en": "Slow down, child... watch your step near the furrows. You're covered in dust; care for a crisp leaf to moisten your throat?"
+                },
+                "shopOpen": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona",
+                    "ja": "この子たちを育てるのは大変だったんだよ。少し高いけど、放射能は一切入ってない、本物の味だよ。",
+                    "en": "These little ones weren't easy to grow. A bit pricey, sure, but they're radiation-free. A rare taste of the old world."
+                },
+                "questHint": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona",
+                    "ja": "水道から砂しか出てこないんだ……。あの子たちが枯れてしまったら、私もおしまいだよ。",
+                    "en": "Nothing but sand coming out of the pipes... If those sprouts wither, I won't have much left to live for."
+                }
+            }
+        },
+        "animationParams": "standard_humanoid_4dir",
+        "dialogueState": "neutral_intro",
+        "otherPayload": {
+            "serviceType": "resource_supply",
+            "techLevel": 1
+        }
+    }
+}

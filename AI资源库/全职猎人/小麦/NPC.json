@@ -1,0 +1,139 @@
+{
+    "schemaVersion": 1,
+    "meta": {
+        "id": "npc_strategic_player_081",
+        "displayName": "小麦 (Komugi)",
+        "style": "wasteland_scifi",
+        "category": "function",
+        "types": [
+            "function",
+            "quest_giver"
+        ],
+        "description": "双目失明的军仪棋天才，拥有通过棋局预测战场走向的奇迹般直觉。",
+        "generator": "manual_template_v1",
+        "createdAt": "2026-04-28T09:00:00Z",
+        "updatedAt": "2026-04-28T09:00:00Z",
+        "tags": [
+            "棋士",
+            "精神领袖",
+            "军仪",
+            "非战斗人员"
+        ]
+    },
+    "assets": {
+        "spritePath": "./komugi_player_sprite.png",
+        "thumbPath": "./komugi_player_thumb.png"
+    },
+    "spritesheet": {
+        "layoutVersion": "yituquan_v1",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "columns": 8,
+        "rows": 12,
+        "margin": 0,
+        "spacing": 0,
+        "defaultFps": 6,
+        "animations": {
+            "idle_down": {
+                "row": 0,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            },
+            "think_down": {
+                "row": 1,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            },
+            "play_move": {
+                "row": 2,
+                "from": 0,
+                "to": 3,
+                "loop": false
+            },
+            "disturbed": {
+                "row": 3,
+                "from": 0,
+                "to": 5,
+                "loop": false
+            }
+        }
+    },
+    "gameplay": {
+        "faction": "中立",
+        "role": "tactician_consultant",
+        "level": 1,
+        "stats": {
+            "hp": 200,
+            "attack": 1,
+            "defense": 5,
+            "moveSpeed": 1.0
+        },
+        "interaction": {
+            "canTalk": true,
+            "canTrade": false,
+            "questGiver": true
+        },
+        "merchant": {
+            "enabled": false,
+            "shopItems": []
+        },
+        "quest": {
+            "enabled": true,
+            "title": "孤孤狸固的终局",
+            "description": "小麦在推演一场跨时代的棋局，但她需要一套失传的“古法军仪棋子”来验证她的新战术——【孤孤狸固】。",
+            "objective": "前往【东戈托旧址】，从瓦砾中寻回那一套由星辰矿石打造的【军仪棋子】。",
+            "rewards": {
+                "gold": 0,
+                "exp": 10000,
+                "items": [
+                    {
+                        "itemId": "acc_blind_light",
+                        "itemName": "小麦的泪痕手帕",
+                        "count": 1,
+                        "effect": "全队暴击率提升10%，洞察敌人弱点"
+                    }
+                ]
+            },
+            "tasks": []
+        }
+    },
+    "ext": {
+        "localization": {
+            "appearance": {
+                "zh": "一名看起来有些邋遢的少女。她双目失明，经常流着鼻涕，背着一副残破的棋盘。她的头发乱蓬蓬的，穿着朴素且多处补丁的连身裙。虽然外表平凡甚至卑微，但当她坐在棋盘前时，周身会散发出一种令人屏息的静谧与威严。",
+                "ja": "鼻水を垂らした、盲目の少女。ボロボロの盤を背負っている。身なりは貧しいが、盤の前に座った瞬間に、神々しいまでの静謐なオーラを放つ。",
+                "en": "A blind girl who often has a runny nose, carrying a worn-out Gungi board. Though she appears unkempt and humble, she radiates a breathtaking aura of authority the moment she sits before a game."
+            },
+            "background": {
+                "zh": "小麦出生在偏远贫民区，是家族中唯一的经济来源。她坚信如果自己在棋局中输掉，人生就失去了意义。在她的世界里，棋盘就是整个宇宙。即使身处乱世，她也只关心下一手棋该落在哪里。",
+                "ja": "辺境の貧民層出身で、家族を養う唯一の手段が軍儀だった。負ければ死ぬという覚悟で盤に向き合っており、彼女にとって盤上が世界の全てである。",
+                "en": "Born into poverty, Komugi was her family's sole breadwinner through Gungi. She lives with the resolve that losing a game means losing her life. To her, the board is the entire universe."
+            },
+            "dialogues": {
+                "greeting": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona",
+                    "ja": "総帥様……あ、いえ、どなた様でしょうか？私と、打ってくださるのですか？",
+                    "en": "Your Majesty... Oh, excuse me. Are you here to play a game with me?"
+                },
+                "questHint": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona如果您能帮我找回来，真的万分感谢。",
+                    "ja": "あの盤の上で、もう一度確かめたいんです。あの人の光を。どうか、お願いできませんか？",
+                    "en": "On that board, I want to confirm it once more... his light. If you could find it for me, I would be truly grateful."
+                },
+                "victory": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona",
+                    "ja": "私は、この日のために生まれてきました。",
+                    "en": "I believe I was born for this very moment."
+                }
+            }
+        },
+        "animationParams": "fragile_humanoid_static",
+        "dialogueState": "polite_humble",
+        "otherPayload": {
+            "specialMechanic": "tactical_prediction",
+            "associatedNPC": "Meruem"
+        }
+    }
+}

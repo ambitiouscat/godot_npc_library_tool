@@ -1,0 +1,212 @@
+{
+    "schemaVersion": 1,
+    "meta": {
+        "id": "npc_emily_301",
+        "displayName": "艾米丽",
+        "style": "medieval",
+        "category": "combat",
+        "types": [
+            "combat"
+        ],
+        "description": "中世纪魔法学院高年级学姐，娇小却极具实战天赋的战斗法师。",
+        "generator": "senior_writer_v2",
+        "createdAt": "2026-04-13T00:00:00Z",
+        "updatedAt": "2026-04-13T00:00:00Z",
+        "tags": [
+            "中世纪",
+            "魔法学院",
+            "学姐",
+            "战斗型",
+            "栗色头发"
+        ]
+    },
+    "assets": {
+        "spritePath": "./sprite.png",
+        "thumbPath": "./thumb.png"
+    },
+    "spritesheet": {
+        "layoutVersion": "yituquan_v1",
+        "frameWidth": 21,
+        "frameHeight": 42,
+        "columns": 12,
+        "rows": 6,
+        "margin": 0,
+        "spacing": 0,
+        "defaultFps": 8,
+        "animations": {
+            "idle_down": {
+                "row": 2,
+                "from": 0,
+                "to": 5,
+                "loop": true
+            },
+            "walk_down": {
+                "row": 3,
+                "from": 0,
+                "to": 5,
+                "loop": true
+            },
+            "idle_left": {
+                "row": 2,
+                "from": 6,
+                "to": 11,
+                "loop": true
+            },
+            "walk_left": {
+                "row": 3,
+                "from": 6,
+                "to": 11,
+                "loop": true
+            },
+            "idle_right": {
+                "row": 2,
+                "from": 6,
+                "to": 11,
+                "loop": true
+            },
+            "walk_right": {
+                "row": 3,
+                "from": 6,
+                "to": 11,
+                "loop": true
+            },
+            "idle_up": {
+                "row": 1,
+                "from": 0,
+                "to": 5,
+                "loop": true
+            },
+            "walk_up": {
+                "row": 1,
+                "from": 6,
+                "to": 11,
+                "loop": true
+            },
+            "run_down": {
+                "row": 4,
+                "from": 0,
+                "to": 5,
+                "loop": true
+            },
+            "run_left": {
+                "row": 4,
+                "from": 6,
+                "to": 11,
+                "loop": true
+            },
+            "run_up": {
+                "row": 5,
+                "from": 0,
+                "to": 5,
+                "loop": true
+            }
+        }
+    },
+    "gameplay": {
+        "faction": "圣芙洛拉魔法学院",
+        "role": "combat_mage_senior",
+        "level": 21,
+        "stats": {
+            "hp": 920,
+            "attack": 142,
+            "defense": 76,
+            "moveSpeed": 118
+        },
+        "interaction": {
+            "canTalk": true,
+            "canTrade": false,
+            "questGiver": true
+        },
+        "combat": {
+            "enabled": true,
+            "aiArchetype": "agile_burst_mage",
+            "element": "arcane_fire",
+            "skills": [
+                {
+                    "skillId": "sk_arcane_bolt_fan",
+                    "skillName": "星火连弹",
+                    "cooldown": 3.5,
+                    "power": 1.0
+                },
+                {
+                    "skillId": "sk_meteoric_circle",
+                    "skillName": "陨辉法环",
+                    "cooldown": 8.0,
+                    "power": 1.6
+                },
+                {
+                    "skillId": "sk_blink_step",
+                    "skillName": "瞬步闪烁",
+                    "cooldown": 5.0,
+                    "power": 0.0
+                }
+            ]
+        },
+        "quest": {
+            "enabled": true,
+            "questId": "qst_academy_017",
+            "title": "学院实战测评",
+            "description": "艾米丽受导师委托，正在筹备高年级实战测评。她需要能够承受魔力冲击的训练魔核，测试结界强度。",
+            "objective": "前往【旧钟塔回廊】击败失控傀儡，收集3枚【稳定魔核】交给艾米丽。",
+            "rewards": {
+                "gold": 1800,
+                "exp": 2200,
+                "items": [
+                    {
+                        "itemId": "acc_emily_ribbon",
+                        "itemName": "艾米丽的护符缎带",
+                        "count": 1
+                    }
+                ]
+            },
+            "tasks": []
+        }
+    },
+    "ext": {
+        "librarySortPriority": 8,
+        "cardPreviewAnim": "idle_down",
+        "animationParams": "standard_humanoid_4dir",
+        "dialogueState": "first_meet_unlocked",
+        "localization": {
+            "appearance": {
+                "zh": "艾米丽个子娇小，栗色短发在耳侧微卷，常用学院徽章发夹固定刘海。她总是穿着改短过的学员斗篷与便于移动的短靴，腰间挂着一本厚厚的战术笔记。她的表情灵动，笑起来像在打什么坏主意，举手投足都带着俏皮与自信。",
+                "ja": "",
+                "en": ""
+            },
+            "background": {
+                "zh": "艾米丽是圣芙洛拉魔法学院战术课的高年级首席，虽然年纪不大，却因实战成绩连年第一，被后辈私下称为“会笑着把人逼进角落的学姐”。她擅长把复杂法术拆成高速连携，先用位移扰乱节奏，再以法环压制对手。课余时，她会在训练场悄悄指导低年级，尤其偏爱鼓励那些天赋一般却肯努力的学生。",
+                "ja": "",
+                "en": ""
+            },
+            "dialogues": {
+                "greeting": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona要不要和我一起练练魔法呀？",
+                    "ja": "",
+                    "en": ""
+                },
+                "shopOpen": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona",
+                    "ja": "",
+                    "en": ""
+                },
+                "questHint": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona",
+                    "ja": "",
+                    "en": ""
+                }
+            }
+        },
+        "spawnCoordinates": {
+            "mapId": "map_magic_academy_yard",
+            "x": 736,
+            "y": 420
+        },
+        "battleProfile": {
+            "engageRadius": 380,
+            "leashRadius": 640,
+            "preferredRange": 220
+        },
+        "otherPayload": {},
+        "projectPrivate": {}
+    }
+}

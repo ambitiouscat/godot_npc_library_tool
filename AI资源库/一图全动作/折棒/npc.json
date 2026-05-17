@@ -1,0 +1,212 @@
+{
+    "schemaVersion": 1,
+    "meta": {
+        "id": "npc_houtarou_301",
+        "displayName": "折木奉太郎",
+        "style": "medieval",
+        "category": "combat",
+        "types": [
+            "combat"
+        ],
+        "description": "节能主义的灰色高中生，拥有出色的推理能力，平时看似懒散却总能在关键时刻发挥智慧。",
+        "generator": "senior_writer_v2",
+        "createdAt": "2026-04-13T00:00:00Z",
+        "updatedAt": "2026-04-13T00:00:00Z",
+        "tags": [
+            "节能主义",
+            "推理",
+            "高中生",
+            "灰色",
+            "智慧"
+        ]
+    },
+    "assets": {
+        "spritePath": "./sprite.png",
+        "thumbPath": "./thumb.png"
+    },
+    "spritesheet": {
+        "layoutVersion": "yituquan_v1",
+        "frameWidth": 21,
+        "frameHeight": 42,
+        "columns": 12,
+        "rows": 6,
+        "margin": 0,
+        "spacing": 0,
+        "defaultFps": 8,
+        "animations": {
+            "idle_down": {
+                "row": 2,
+                "from": 0,
+                "to": 5,
+                "loop": true
+            },
+            "walk_down": {
+                "row": 3,
+                "from": 0,
+                "to": 5,
+                "loop": true
+            },
+            "idle_left": {
+                "row": 2,
+                "from": 6,
+                "to": 11,
+                "loop": true
+            },
+            "walk_left": {
+                "row": 3,
+                "from": 6,
+                "to": 11,
+                "loop": true
+            },
+            "idle_right": {
+                "row": 2,
+                "from": 6,
+                "to": 11,
+                "loop": true
+            },
+            "walk_right": {
+                "row": 3,
+                "from": 6,
+                "to": 11,
+                "loop": true
+            },
+            "idle_up": {
+                "row": 1,
+                "from": 0,
+                "to": 5,
+                "loop": true
+            },
+            "walk_up": {
+                "row": 1,
+                "from": 6,
+                "to": 11,
+                "loop": true
+            },
+            "run_down": {
+                "row": 4,
+                "from": 0,
+                "to": 5,
+                "loop": true
+            },
+            "run_left": {
+                "row": 4,
+                "from": 6,
+                "to": 11,
+                "loop": true
+            },
+            "run_up": {
+                "row": 5,
+                "from": 0,
+                "to": 5,
+                "loop": true
+            }
+        }
+    },
+    "gameplay": {
+        "faction": "古典文学社",
+        "role": "detective_student",
+        "level": 21,
+        "stats": {
+            "hp": 920,
+            "attack": 142,
+            "defense": 76,
+            "moveSpeed": 118
+        },
+        "interaction": {
+            "canTalk": true,
+            "canTrade": false,
+            "questGiver": true
+        },
+        "combat": {
+            "enabled": true,
+            "aiArchetype": "tactical_thinker",
+            "element": "arcane_mind",
+            "skills": [
+                {
+                    "skillId": "sk_deduction_eye",
+                    "skillName": "推理之眼",
+                    "cooldown": 3.5,
+                    "power": 1.0
+                },
+                {
+                    "skillId": "sk_energy_efficiency",
+                    "skillName": "节能战术",
+                    "cooldown": 8.0,
+                    "power": 1.6
+                },
+                {
+                    "skillId": "sk_truth_reveal",
+                    "skillName": "真相揭露",
+                    "cooldown": 5.0,
+                    "power": 0.0
+                }
+            ]
+        },
+        "quest": {
+            "enabled": true,
+            "questId": "qst_academy_017",
+            "title": "古籍之谜",
+            "description": "折木奉太郎受古典文学社委托，正在调查一本古老的社刊。他需要找到缺失的 pages，解开其中隐藏的秘密。",
+            "objective": "前往【图书馆古籍区】调查古老社刊，收集3页【缺失的记录】交给折木奉太郎。",
+            "rewards": {
+                "gold": 1800,
+                "exp": 2200,
+                "items": [
+                    {
+                        "itemId": "acc_houtarou_glasses",
+                        "itemName": "奉太郎的眼镜",
+                        "count": 1
+                    }
+                ]
+            },
+            "tasks": []
+        }
+    },
+    "ext": {
+        "librarySortPriority": 8,
+        "cardPreviewAnim": "idle_down",
+        "animationParams": "standard_humanoid_4dir",
+        "dialogueState": "first_meet_unlocked",
+        "localization": {
+            "appearance": {
+                "zh": "折木奉太郎身材修长，有着灰色的短发和同样灰色的瞳孔，总是带着一副无框眼镜。他穿着米黄色的校服，领口处系着黑色的领结，给人一种慵懒却又不失整洁的感觉。他的表情通常很平静，很少有大幅度的情绪波动，说话时总是慢条斯理的。",
+                "ja": "折木奉太郎は長身で、グレーのショートヘアと同じくグレーの瞳をしており、いつも縁なし眼鏡をかけている。彼はベージュ色の制服を着ており、襟元には黒いネクタイを結び、怠惰でありながら清潔感のある印象を与える。表情は普段とても穏やかで、大きな感情の揺れを見せることは少なく、話す時はいつもゆっくりとしている。",
+                "en": "Houtarou Oreki is tall and slender, with short gray hair and matching gray eyes, always wearing rimless glasses. He wears a beige school uniform with a black necktie at the collar, giving an impression of laziness yet neatness. His expression is usually calm, rarely showing large emotional fluctuations, and he always speaks in a slow, measured manner."
+            },
+            "background": {
+                "zh": "折木奉太郎是神山高中古典文学社的成员，奉行\"节能主义\"，认为\"没必要的事不做，必要的事尽快解决\"。虽然平时看起来懒散，但他拥有出色的推理能力，总能在关键时刻解开各种谜题。他加入古典文学社后，与千反田爱瑠等人一起解决了许多校园中的神秘事件，逐渐从一个旁观者变成了积极参与的角色。",
+                "ja": "折木奉太郎は神山高校の古典文学部の部員で、「エネルギー節約主義」を信条とし、「やらなくていいことはやらない、やらなきゃいけないことは手短に」と考えている。普段は怠惰に見えるが、優れた推理能力を持ち、重要な時に様々な謎を解き明かすことができる。古典文学部に入部した後、千反田愛瑠らと共に多くの学園のミステリー事件を解決し、次第に傍観者から積極的な参加者へと変化していった。",
+                "en": "Houtarou Oreki is a member of the Classic Literature Club at Kamiyama High School, adhering to his \"energy-saving philosophy\" of \"not doing what doesn't need to be done, and doing what must be done quickly.\" Although he appears lazy normally, he possesses outstanding deductive abilities and can solve various mysteries at critical moments. After joining the Classic Literature Club, he solved many school mystery cases together with Eru Chitanda and others, gradually transforming from an observer to an active participant."
+            },
+            "dialogues": {
+                "greeting": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona如果是麻烦的事，我可是会拒绝的哦。",
+                    "ja": "こんにちは、何か用ですか？面倒なことなら、僕は拒否しますよ。",
+                    "en": "Hello, do you need something? If it's something troublesome, I'll have to refuse."
+                },
+                "shopOpen": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona..算了，还是算了。",
+                    "ja": "僕にはたいしたものはありませんよ。もし推理のテクニックを知りたいなら…いや、やめておきます。",
+                    "en": "I don't have anything special here. If you want to learn some deduction techniques... never mind, forget it."
+                },
+                "questHint": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona..虽然很麻烦，但既然接下了就必须解决。帮我找一下缺失的记录吧，我会给你相应的报酬。",
+                    "ja": "古書庫の謎ですか…面倒ですが、引き受けたからには解決しなければ。欠落した記録を探してきてください。相応の報酬は用意します。",
+                    "en": "A mystery in the ancient documents... It's troublesome, but since I've taken it on, I must solve it. Please find the missing records. I'll prepare appropriate compensation."
+                }
+            }
+        },
+        "spawnCoordinates": {
+            "mapId": "map_magic_academy_yard",
+            "x": 736,
+            "y": 420
+        },
+        "battleProfile": {
+            "engageRadius": 380,
+            "leashRadius": 640,
+            "preferredRange": 220
+        },
+        "otherPayload": {},
+        "projectPrivate": {}
+    }
+}

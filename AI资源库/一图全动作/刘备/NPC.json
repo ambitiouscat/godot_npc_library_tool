@@ -1,0 +1,169 @@
+{
+    "schemaVersion": 1,
+    "meta": {
+        "id": "npc_warlord_001",
+        "displayName": "玄德",
+        "style": "gufeng",
+        "category": "function",
+        "types": [
+            "leader",
+            "merchant",
+            "quest_giver"
+        ],
+        "description": "流窜于边境废墟的草鞋贩子，但其身后的重装甲机甲证明了他绝非等闲之辈。",
+        "generator": "manual_template_v1",
+        "createdAt": "2026-04-17T15:30:00Z",
+        "updatedAt": "2026-04-17T15:30:00Z",
+        "tags": [
+            "汉室宗亲",
+            "仁义护盾",
+            "双股剑驱动器"
+        ]
+    },
+    "assets": {
+        "spritePath": "./liubei_warlord_sprite.png",
+        "thumbPath": "./liubei_warlord_thumb.png"
+    },
+    "spritesheet": {
+        "layoutVersion": "yituquan_v1",
+        "frameWidth": 128,
+        "frameHeight": 128,
+        "columns": 8,
+        "rows": 12,
+        "margin": 0,
+        "spacing": 0,
+        "defaultFps": 8,
+        "animations": {
+            "idle_down": {
+                "row": 0,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            },
+            "walk_down": {
+                "row": 1,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            },
+            "idle_left": {
+                "row": 2,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            },
+            "walk_left": {
+                "row": 3,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            },
+            "idle_up": {
+                "row": 6,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            },
+            "walk_up": {
+                "row": 7,
+                "from": 0,
+                "to": 7,
+                "loop": true
+            }
+        }
+    },
+    "gameplay": {
+        "faction": "蜀汉集团",
+        "role": "charismatic_leader",
+        "level": 40,
+        "stats": {
+            "hp": 5500,
+            "attack": 120,
+            "defense": 200,
+            "moveSpeed": 2.5
+        },
+        "interaction": {
+            "canTalk": true,
+            "canTrade": true,
+            "questGiver": true
+        },
+        "merchant": {
+            "enabled": true,
+            "shopItems": [
+                {
+                    "itemId": "gear_straw_sandal_reinforced",
+                    "itemName": "手工编织纳米草鞋",
+                    "itemType": "足部装备",
+                    "price": 150,
+                    "count": 99,
+                    "spritePath": "",
+                    "stock": 99
+                },
+                {
+                    "itemId": "weapon_twin_blade_replica",
+                    "itemName": "雌雄双股剑·仿品",
+                    "itemType": "近战武器",
+                    "price": 12000,
+                    "count": 1,
+                    "spritePath": "",
+                    "stock": 1
+                }
+            ]
+        },
+        "quest": {
+            "enabled": true,
+            "title": "桃园的余晖",
+            "description": "玄德的两位义弟在突围时遗失了象征身份的电子印信，他希望你能潜入曹氏重工的监控区将其寻回。",
+            "objective": "前往【许昌工业区】，潜入数据中心，回收【关羽的青龙芯片】与【张飞的蛇矛代码】。",
+            "rewards": {
+                "gold": 15000,
+                "exp": 8000,
+                "items": [
+                    {
+                        "itemId": "acc_mercy_badge",
+                        "itemName": "仁义勋章",
+                        "count": 1
+                    }
+                ]
+            },
+            "tasks": []
+        }
+    },
+    "ext": {
+        "localization": {
+            "appearance": {
+                "zh": "身着褪色的绿色军用风衣，内里却露出一件古旧的草编背心。他双手极长，耳垂宽厚，眼神中带着一种让人无法拒绝的诚恳。虽然背着两柄散发着幽蓝光芒的高周波刀刃，但他看起来更像一个疲惫的旅行商人。",
+                "ja": "色あせた緑の軍用コートを纏い、その下には古びた藁編みのベストが見える。腕が非常に長く、耳たぶは厚い。その瞳には拒みがたい誠実さが宿っている。二振りの高周波ブレードを背負っているが、その姿は疲れ果てた旅商人のようでもある。",
+                "en": "Wearing a faded green military trench coat over an old straw-woven vest. His arms are unusually long, with thick earlobes and eyes reflecting an undeniable sincerity. Despite the two high-frequency blue blades on his back, he looks more like a weary traveling merchant."
+            },
+            "background": {
+                "zh": "自称汉室后裔，但在赛博荒野中，这更多被视为一种浪漫的偏执。他坚持在战乱中编织草鞋并廉价出售给难民，以此维持情报网络。他流离半生，却总能吸引到最顶尖的战士追随。对他而言，仁义不是口号，而是这冷酷世界中唯一的底层协议。",
+                "ja": "漢室の後裔を自称するが、サイバー荒野ではロマンチックな偏執狂と見なされている。難民に藁草履を安く売ることで情報網を維持している。半生を放浪に費やしてきたが、常に超一流の戦士たちが彼に従う。彼にとって仁義とはスローガンではなく、この冷酷な世界における唯一のプロトコルである。",
+                "en": "Claims to be a descendant of the Han Imperial family, a claim seen as romantic obsession in the cyber-wasteland. He maintains an intelligence network by weaving and selling straw sandals to refugees. Despite a life of exile, he always attracts elite warriors. To him, 'Benevolence' isn't just a slogan—it's the only base protocol in a cold world."
+            },
+            "dialogues": {
+                "greeting": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona这位壮士，买双鞋吗？",
+                    "ja": "我が半生を漂泊に費やしたが、この地を復興させる希望は一度も捨ててはおらん。……そこの御仁、草履を一足いかがかな？",
+                    "en": "I have wandered half my life, yet I have never lost hope for the restoration of this land. Brave soul, would you like to buy a pair of sandals?"
+                },
+                "shopOpen": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona想要更强力的武装？那得看你是否志同道合。",
+                    "ja": "この藁草履は安物だが、どんな泥濘も越えていける。より強力な武装が必要か？ならば、貴殿の志を見せてもらおう。",
+                    "en": "These sandals may be cheap, but they will carry you through the muddiest wastelands. Looking for heavier arms? That depends on if our paths align."
+                },
+                "questHint": {
+                    "zh": "像素交流群 群号：1079961300，密码：bimelona",
+                    "ja": "我が義弟たちの尊厳を、歯車とアルゴリズムしか知らぬ冷徹な機械どもの手に渡しておくわけにはいかぬ。",
+                    "en": "The dignity of my brothers should not remain in the hands of cold machines that know only gears and algorithms."
+                }
+            }
+        },
+        "animationParams": "noble_leader_humanoid",
+        "dialogueState": "benevolent_plea",
+        "otherPayload": {
+            "serviceType": "faction_rep_trade",
+            "techLevel": 4
+        }
+    }
+}
